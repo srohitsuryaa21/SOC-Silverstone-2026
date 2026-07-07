@@ -1,0 +1,1521 @@
+Driver,LapNumber,LapTime,Stint,Compound,TyreLife,PitInTime,PitOutTime,Deleted,LapTimeSeconds,Team,Session
+HAM,2.0,0 days 00:01:29.582000,1.0,MEDIUM,2.0,,,False,89.582,Ferrari,SQ
+HAM,3.0,0 days 00:02:06.281000,1.0,MEDIUM,3.0,,,False,126.281,Ferrari,SQ
+HAM,4.0,0 days 00:01:29.273000,1.0,MEDIUM,4.0,,,False,89.273,Ferrari,SQ
+HAM,5.0,0 days 00:02:02.807000,1.0,MEDIUM,5.0,,,False,122.807,Ferrari,SQ
+HAM,8.0,0 days 00:01:28.747000,2.0,MEDIUM,2.0,,,False,88.747,Ferrari,SQ
+HAM,9.0,0 days 00:02:04.342000,2.0,MEDIUM,3.0,,,False,124.342,Ferrari,SQ
+HAM,10.0,0 days 00:02:03.430000,2.0,MEDIUM,4.0,,,False,123.43,Ferrari,SQ
+HAM,13.0,0 days 00:01:28.376000,3.0,SOFT,2.0,,,False,88.376,Ferrari,SQ
+ANT,2.0,0 days 00:01:29.818000,1.0,MEDIUM,2.0,,,False,89.818,Mercedes,SQ
+ANT,5.0,0 days 00:01:29.746000,2.0,MEDIUM,5.0,,,False,89.746,Mercedes,SQ
+ANT,8.0,0 days 00:01:28.846000,3.0,MEDIUM,2.0,,,False,88.846,Mercedes,SQ
+ANT,11.0,0 days 00:01:29.391000,4.0,MEDIUM,5.0,,,False,89.391,Mercedes,SQ
+ANT,14.0,0 days 00:01:28.387000,5.0,SOFT,2.0,,,False,88.387,Mercedes,SQ
+LEC,2.0,0 days 00:01:29.793000,1.0,MEDIUM,2.0,,,False,89.793,Ferrari,SQ
+LEC,3.0,0 days 00:02:02.816000,1.0,MEDIUM,3.0,,,False,122.816,Ferrari,SQ
+LEC,4.0,0 days 00:01:29.380000,1.0,MEDIUM,4.0,,,False,89.38,Ferrari,SQ
+LEC,7.0,0 days 00:01:28.922000,2.0,MEDIUM,2.0,,,False,88.922,Ferrari,SQ
+LEC,8.0,0 days 00:02:04.110000,2.0,MEDIUM,3.0,,,False,124.11,Ferrari,SQ
+LEC,9.0,0 days 00:02:04.843000,2.0,MEDIUM,4.0,,,False,124.843,Ferrari,SQ
+LEC,10.0,0 days 00:01:28.967000,2.0,MEDIUM,5.0,,,False,88.967,Ferrari,SQ
+LEC,13.0,0 days 00:01:28.703000,3.0,SOFT,2.0,,,False,88.703,Ferrari,SQ
+RUS,2.0,0 days 00:01:30.152000,1.0,MEDIUM,2.0,,,False,90.152,Mercedes,SQ
+RUS,5.0,0 days 00:01:29.675000,2.0,MEDIUM,5.0,,,False,89.675,Mercedes,SQ
+RUS,8.0,0 days 00:01:29.474000,3.0,MEDIUM,2.0,,,False,89.474,Mercedes,SQ
+RUS,9.0,0 days 00:02:08.332000,3.0,MEDIUM,3.0,,,False,128.332,Mercedes,SQ
+RUS,10.0,0 days 00:01:59.068000,3.0,MEDIUM,4.0,,,False,119.068,Mercedes,SQ
+RUS,11.0,0 days 00:01:29.246000,3.0,MEDIUM,5.0,,,False,89.246,Mercedes,SQ
+RUS,14.0,0 days 00:01:28.733000,4.0,SOFT,2.0,,,False,88.733,Mercedes,SQ
+PIA,2.0,0 days 00:01:29.583000,1.0,MEDIUM,2.0,,,False,89.583,McLaren,SQ
+PIA,5.0,0 days 00:01:29.120000,2.0,MEDIUM,2.0,,,False,89.12,McLaren,SQ
+PIA,6.0,0 days 00:02:01.497000,2.0,MEDIUM,3.0,,,False,121.497,McLaren,SQ
+PIA,7.0,0 days 00:01:59.510000,2.0,MEDIUM,4.0,,,False,119.51,McLaren,SQ
+PIA,8.0,0 days 00:01:29.651000,2.0,MEDIUM,5.0,,,False,89.651,McLaren,SQ
+PIA,11.0,0 days 00:01:28.772000,3.0,SOFT,2.0,,,False,88.772,McLaren,SQ
+VER,2.0,0 days 00:01:29.954000,1.0,MEDIUM,2.0,,,False,89.954,Red Bull Racing,SQ
+VER,3.0,0 days 00:02:10.687000,1.0,MEDIUM,3.0,,,False,130.687,Red Bull Racing,SQ
+VER,4.0,0 days 00:02:11.523000,1.0,MEDIUM,4.0,,,False,131.523,Red Bull Racing,SQ
+VER,5.0,0 days 00:01:29.689000,1.0,MEDIUM,5.0,,,False,89.689,Red Bull Racing,SQ
+VER,8.0,0 days 00:01:29.242000,2.0,MEDIUM,2.0,,,False,89.242,Red Bull Racing,SQ
+VER,11.0,0 days 00:01:28.697000,3.0,SOFT,2.0,,,False,88.697,Red Bull Racing,SQ
+NOR,2.0,0 days 00:01:30.142000,1.0,MEDIUM,2.0,,,False,90.142,McLaren,SQ
+NOR,5.0,0 days 00:01:30.234000,2.0,MEDIUM,5.0,,,False,90.234,McLaren,SQ
+NOR,8.0,0 days 00:01:29.401000,3.0,MEDIUM,2.0,,,False,89.401,McLaren,SQ
+NOR,11.0,0 days 00:01:29.649000,4.0,MEDIUM,5.0,,,False,89.649,McLaren,SQ
+NOR,14.0,0 days 00:01:28.740000,5.0,SOFT,2.0,,,False,88.74,McLaren,SQ
+HAD,2.0,0 days 00:01:29.470000,1.0,MEDIUM,2.0,,,False,89.47,Red Bull Racing,SQ
+HAD,3.0,0 days 00:02:08.001000,1.0,MEDIUM,3.0,,,False,128.001,Red Bull Racing,SQ
+HAD,7.0,0 days 00:01:29.280000,2.0,MEDIUM,2.0,,,False,89.28,Red Bull Racing,SQ
+HAD,8.0,0 days 00:02:14.604000,2.0,MEDIUM,3.0,,,False,134.604,Red Bull Racing,SQ
+HAD,9.0,0 days 00:02:04.009000,2.0,MEDIUM,4.0,,,False,124.009,Red Bull Racing,SQ
+HAD,10.0,0 days 00:01:29.383000,2.0,MEDIUM,5.0,,,False,89.383,Red Bull Racing,SQ
+HAD,13.0,0 days 00:01:28.835000,3.0,SOFT,2.0,,,False,88.835,Red Bull Racing,SQ
+HUL,2.0,0 days 00:01:30.704000,1.0,MEDIUM,2.0,,,False,90.704,Audi,SQ
+HUL,5.0,0 days 00:01:30.107000,2.0,MEDIUM,5.0,,,False,90.107,Audi,SQ
+HUL,8.0,0 days 00:01:29.729000,3.0,MEDIUM,2.0,,,False,89.729,Audi,SQ
+HUL,11.0,0 days 00:01:29.707000,4.0,MEDIUM,5.0,,,False,89.707,Audi,SQ
+LAW,2.0,0 days 00:01:29.990000,1.0,MEDIUM,2.0,,,False,89.99,Racing Bulls,SQ
+LAW,3.0,0 days 00:02:02.999000,1.0,MEDIUM,3.0,,,False,122.999,Racing Bulls,SQ
+LAW,4.0,0 days 00:01:58.547000,1.0,MEDIUM,4.0,,,False,118.547,Racing Bulls,SQ
+LAW,5.0,0 days 00:01:29.850000,1.0,MEDIUM,5.0,,,False,89.85,Racing Bulls,SQ
+LAW,8.0,0 days 00:01:29.067000,2.0,MEDIUM,2.0,,,False,89.067,Racing Bulls,SQ
+LAW,11.0,0 days 00:01:28.927000,3.0,SOFT,2.0,,,False,88.927,Racing Bulls,SQ
+COL,2.0,0 days 00:01:31.017000,1.0,MEDIUM,2.0,,,False,91.017,Alpine,SQ
+COL,3.0,0 days 00:02:21.005000,1.0,MEDIUM,3.0,,,False,141.005,Alpine,SQ
+COL,4.0,0 days 00:02:16.028000,1.0,MEDIUM,4.0,,,False,136.028,Alpine,SQ
+COL,5.0,0 days 00:01:30.894000,1.0,MEDIUM,5.0,,,False,90.894,Alpine,SQ
+COL,8.0,0 days 00:01:29.983000,2.0,MEDIUM,2.0,,,False,89.983,Alpine,SQ
+BOR,2.0,0 days 00:01:30.560000,1.0,MEDIUM,2.0,,,False,90.56,Audi,SQ
+BOR,5.0,0 days 00:01:30.407000,2.0,MEDIUM,5.0,,,False,90.407,Audi,SQ
+BOR,8.0,0 days 00:01:29.679000,3.0,MEDIUM,2.0,,,False,89.679,Audi,SQ
+BOR,11.0,0 days 00:01:30.199000,4.0,MEDIUM,5.0,,,False,90.199,Audi,SQ
+LIN,2.0,0 days 00:01:30.526000,1.0,MEDIUM,2.0,,,False,90.526,Racing Bulls,SQ
+LIN,3.0,0 days 00:02:22.948000,1.0,MEDIUM,3.0,,,False,142.948,Racing Bulls,SQ
+LIN,4.0,0 days 00:02:17.615000,1.0,MEDIUM,4.0,,,False,137.615,Racing Bulls,SQ
+LIN,5.0,0 days 00:01:30.453000,1.0,MEDIUM,5.0,,,False,90.453,Racing Bulls,SQ
+LIN,8.0,0 days 00:01:29.330000,2.0,MEDIUM,2.0,,,False,89.33,Racing Bulls,SQ
+LIN,11.0,0 days 00:01:29.367000,3.0,SOFT,2.0,,,False,89.367,Racing Bulls,SQ
+BEA,2.0,0 days 00:01:31.416000,1.0,MEDIUM,2.0,,,False,91.416,Haas F1 Team,SQ
+BEA,5.0,0 days 00:01:31.083000,2.0,MEDIUM,5.0,,,False,91.083,Haas F1 Team,SQ
+SAI,2.0,0 days 00:01:46.413000,1.0,MEDIUM,2.0,,,False,106.413,Williams,SQ
+SAI,3.0,0 days 00:01:31.112000,1.0,MEDIUM,3.0,,,False,91.112,Williams,SQ
+SAI,4.0,0 days 00:02:00.227000,1.0,MEDIUM,4.0,,,False,120.227,Williams,SQ
+SAI,5.0,0 days 00:02:02.973000,1.0,MEDIUM,5.0,,,False,122.973,Williams,SQ
+SAI,6.0,0 days 00:01:31.073000,1.0,MEDIUM,6.0,,,False,91.073,Williams,SQ
+SAI,9.0,0 days 00:01:30.197000,2.0,MEDIUM,2.0,,,False,90.197,Williams,SQ
+OCO,2.0,0 days 00:01:31.714000,1.0,MEDIUM,2.0,,,False,91.714,Haas F1 Team,SQ
+OCO,5.0,0 days 00:01:32.063000,2.0,MEDIUM,5.0,,,False,92.063,Haas F1 Team,SQ
+ALB,2.0,0 days 00:01:46.562000,1.0,MEDIUM,2.0,,,False,106.562,Williams,SQ
+ALB,3.0,0 days 00:01:31.307000,1.0,MEDIUM,3.0,,,False,91.307,Williams,SQ
+ALB,4.0,0 days 00:02:09.459000,1.0,MEDIUM,4.0,,,False,129.459,Williams,SQ
+ALB,5.0,0 days 00:01:52.179000,1.0,MEDIUM,5.0,,,False,112.179,Williams,SQ
+ALB,6.0,0 days 00:01:30.779000,1.0,MEDIUM,6.0,,,False,90.779,Williams,SQ
+ALB,9.0,0 days 00:01:30.650000,2.0,MEDIUM,2.0,,,False,90.65,Williams,SQ
+ALB,12.0,0 days 00:01:30.806000,3.0,MEDIUM,5.0,,,False,90.806,Williams,SQ
+BOT,2.0,0 days 00:01:32.508000,1.0,MEDIUM,2.0,,,False,92.508,Cadillac,SQ
+BOT,5.0,0 days 00:01:32.020000,2.0,MEDIUM,5.0,,,False,92.02,Cadillac,SQ
+PER,2.0,0 days 00:01:31.862000,1.0,MEDIUM,2.0,,,False,91.862,Cadillac,SQ
+PER,5.0,0 days 00:01:31.776000,2.0,MEDIUM,5.0,,,False,91.776,Cadillac,SQ
+ALO,2.0,0 days 00:01:32.921000,1.0,MEDIUM,2.0,,,False,92.921,Aston Martin,SQ
+ALO,3.0,0 days 00:02:15.236000,1.0,MEDIUM,3.0,,,False,135.236,Aston Martin,SQ
+ALO,4.0,0 days 00:01:32.910000,1.0,MEDIUM,4.0,,,False,92.91,Aston Martin,SQ
+GAS,2.0,0 days 00:01:30.444000,1.0,MEDIUM,2.0,,,False,90.444,Alpine,SQ
+GAS,3.0,0 days 00:02:03.767000,1.0,MEDIUM,3.0,,,False,123.767,Alpine,SQ
+GAS,4.0,0 days 00:01:58.487000,1.0,MEDIUM,4.0,,,False,118.487,Alpine,SQ
+GAS,5.0,0 days 00:01:33.941000,1.0,MEDIUM,5.0,,,False,93.941,Alpine,SQ
+GAS,8.0,0 days 00:01:29.482000,2.0,MEDIUM,2.0,,,False,89.482,Alpine,SQ
+STR,3.0,0 days 00:02:23.031000,1.0,MEDIUM,3.0,,,False,143.031,Aston Martin,SQ
+STR,4.0,0 days 00:01:32.988000,1.0,MEDIUM,4.0,,,False,92.988,Aston Martin,SQ
+ANT,2.0,0 days 00:01:32.381000,1.0,MEDIUM,2.0,,,False,92.381,Mercedes,S
+ANT,3.0,0 days 00:01:32.330000,1.0,MEDIUM,3.0,,,False,92.33,Mercedes,S
+ANT,4.0,0 days 00:01:31.970000,1.0,MEDIUM,4.0,,,False,91.97,Mercedes,S
+ANT,5.0,0 days 00:01:31.975000,1.0,MEDIUM,5.0,,,False,91.975,Mercedes,S
+ANT,6.0,0 days 00:01:32.104000,1.0,MEDIUM,6.0,,,False,92.104,Mercedes,S
+ANT,7.0,0 days 00:01:32.450000,1.0,MEDIUM,7.0,,,False,92.45,Mercedes,S
+ANT,8.0,0 days 00:01:32.449000,1.0,MEDIUM,8.0,,,False,92.449,Mercedes,S
+ANT,9.0,0 days 00:01:32.463000,1.0,MEDIUM,9.0,,,False,92.463,Mercedes,S
+ANT,10.0,0 days 00:01:32.444000,1.0,MEDIUM,10.0,,,False,92.444,Mercedes,S
+ANT,11.0,0 days 00:01:32.083000,1.0,MEDIUM,11.0,,,False,92.083,Mercedes,S
+ANT,12.0,0 days 00:01:32.283000,1.0,MEDIUM,12.0,,,False,92.283,Mercedes,S
+ANT,13.0,0 days 00:01:32.574000,1.0,MEDIUM,13.0,,,False,92.574,Mercedes,S
+ANT,14.0,0 days 00:01:32.346000,1.0,MEDIUM,14.0,,,False,92.346,Mercedes,S
+ANT,15.0,0 days 00:01:32.068000,1.0,MEDIUM,15.0,,,False,92.068,Mercedes,S
+ANT,16.0,0 days 00:01:32.047000,1.0,MEDIUM,16.0,,,False,92.047,Mercedes,S
+ANT,17.0,0 days 00:01:31.607000,1.0,MEDIUM,17.0,,,False,91.607,Mercedes,S
+HAM,2.0,0 days 00:01:32.115000,1.0,MEDIUM,2.0,,,False,92.115,Ferrari,S
+HAM,3.0,0 days 00:01:32.544000,1.0,MEDIUM,3.0,,,False,92.544,Ferrari,S
+HAM,4.0,0 days 00:01:32.219000,1.0,MEDIUM,4.0,,,False,92.219,Ferrari,S
+HAM,5.0,0 days 00:01:31.908000,1.0,MEDIUM,5.0,,,False,91.908,Ferrari,S
+HAM,6.0,0 days 00:01:32.309000,1.0,MEDIUM,6.0,,,False,92.309,Ferrari,S
+HAM,7.0,0 days 00:01:32.590000,1.0,MEDIUM,7.0,,,False,92.59,Ferrari,S
+HAM,8.0,0 days 00:01:33.917000,1.0,MEDIUM,8.0,,,False,93.917,Ferrari,S
+HAM,9.0,0 days 00:01:32.387000,1.0,MEDIUM,9.0,,,False,92.387,Ferrari,S
+HAM,10.0,0 days 00:01:32.485000,1.0,MEDIUM,10.0,,,False,92.485,Ferrari,S
+HAM,11.0,0 days 00:01:32.450000,1.0,MEDIUM,11.0,,,False,92.45,Ferrari,S
+HAM,12.0,0 days 00:01:32.741000,1.0,MEDIUM,12.0,,,False,92.741,Ferrari,S
+HAM,13.0,0 days 00:01:32.325000,1.0,MEDIUM,13.0,,,False,92.325,Ferrari,S
+HAM,14.0,0 days 00:01:32.418000,1.0,MEDIUM,14.0,,,False,92.418,Ferrari,S
+HAM,15.0,0 days 00:01:32.544000,1.0,MEDIUM,15.0,,,False,92.544,Ferrari,S
+HAM,16.0,0 days 00:01:32.392000,1.0,MEDIUM,16.0,,,False,92.392,Ferrari,S
+HAM,17.0,0 days 00:01:32.046000,1.0,MEDIUM,17.0,,,False,92.046,Ferrari,S
+NOR,2.0,0 days 00:01:33.949000,1.0,MEDIUM,2.0,,,False,93.949,McLaren,S
+NOR,3.0,0 days 00:01:33.704000,1.0,MEDIUM,3.0,,,False,93.704,McLaren,S
+NOR,4.0,0 days 00:01:32.858000,1.0,MEDIUM,4.0,,,False,92.858,McLaren,S
+NOR,5.0,0 days 00:01:32.406000,1.0,MEDIUM,5.0,,,False,92.406,McLaren,S
+NOR,6.0,0 days 00:01:32.499000,1.0,MEDIUM,6.0,,,False,92.499,McLaren,S
+NOR,7.0,0 days 00:01:32.233000,1.0,MEDIUM,7.0,,,False,92.233,McLaren,S
+NOR,8.0,0 days 00:01:32.562000,1.0,MEDIUM,8.0,,,False,92.562,McLaren,S
+NOR,9.0,0 days 00:01:32.663000,1.0,MEDIUM,9.0,,,False,92.663,McLaren,S
+NOR,10.0,0 days 00:01:32.946000,1.0,MEDIUM,10.0,,,False,92.946,McLaren,S
+NOR,11.0,0 days 00:01:32.563000,1.0,MEDIUM,11.0,,,False,92.563,McLaren,S
+NOR,12.0,0 days 00:01:32.472000,1.0,MEDIUM,12.0,,,False,92.472,McLaren,S
+NOR,13.0,0 days 00:01:32.877000,1.0,MEDIUM,13.0,,,False,92.877,McLaren,S
+NOR,14.0,0 days 00:01:32.894000,1.0,MEDIUM,14.0,,,False,92.894,McLaren,S
+NOR,15.0,0 days 00:01:33.025000,1.0,MEDIUM,15.0,,,False,93.025,McLaren,S
+NOR,16.0,0 days 00:01:32.303000,1.0,MEDIUM,16.0,,,False,92.303,McLaren,S
+NOR,17.0,0 days 00:01:32.190000,1.0,MEDIUM,17.0,,,False,92.19,McLaren,S
+RUS,2.0,0 days 00:01:34.618000,1.0,MEDIUM,2.0,,,False,94.618,Mercedes,S
+RUS,3.0,0 days 00:01:34.906000,1.0,MEDIUM,3.0,,,False,94.906,Mercedes,S
+RUS,4.0,0 days 00:01:33.247000,1.0,MEDIUM,4.0,,,False,93.247,Mercedes,S
+RUS,5.0,0 days 00:01:32.507000,1.0,MEDIUM,5.0,,,False,92.507,Mercedes,S
+RUS,6.0,0 days 00:01:32.433000,1.0,MEDIUM,6.0,,,False,92.433,Mercedes,S
+RUS,7.0,0 days 00:01:32.149000,1.0,MEDIUM,7.0,,,False,92.149,Mercedes,S
+RUS,8.0,0 days 00:01:33.344000,1.0,MEDIUM,8.0,,,False,93.344,Mercedes,S
+RUS,9.0,0 days 00:01:32.488000,1.0,MEDIUM,9.0,,,False,92.488,Mercedes,S
+RUS,10.0,0 days 00:01:33.402000,1.0,MEDIUM,10.0,,,False,93.402,Mercedes,S
+RUS,11.0,0 days 00:01:32.456000,1.0,MEDIUM,11.0,,,False,92.456,Mercedes,S
+RUS,12.0,0 days 00:01:32.420000,1.0,MEDIUM,12.0,,,False,92.42,Mercedes,S
+RUS,13.0,0 days 00:01:32.441000,1.0,MEDIUM,13.0,,,False,92.441,Mercedes,S
+RUS,14.0,0 days 00:01:32.295000,1.0,MEDIUM,14.0,,,False,92.295,Mercedes,S
+RUS,15.0,0 days 00:01:32.393000,1.0,MEDIUM,15.0,,,False,92.393,Mercedes,S
+RUS,16.0,0 days 00:01:32.218000,1.0,MEDIUM,16.0,,,False,92.218,Mercedes,S
+RUS,17.0,0 days 00:01:31.977000,1.0,MEDIUM,17.0,,,False,91.977,Mercedes,S
+LEC,2.0,0 days 00:01:34.376000,1.0,MEDIUM,2.0,,,False,94.376,Ferrari,S
+LEC,3.0,0 days 00:01:34.535000,1.0,MEDIUM,3.0,,,False,94.535,Ferrari,S
+LEC,4.0,0 days 00:01:33.244000,1.0,MEDIUM,4.0,,,False,93.244,Ferrari,S
+LEC,5.0,0 days 00:01:32.598000,1.0,MEDIUM,5.0,,,False,92.598,Ferrari,S
+LEC,6.0,0 days 00:01:32.642000,1.0,MEDIUM,6.0,,,False,92.642,Ferrari,S
+LEC,7.0,0 days 00:01:32.520000,1.0,MEDIUM,7.0,,,False,92.52,Ferrari,S
+LEC,8.0,0 days 00:01:32.604000,1.0,MEDIUM,8.0,,,False,92.604,Ferrari,S
+LEC,9.0,0 days 00:01:32.800000,1.0,MEDIUM,9.0,,,False,92.8,Ferrari,S
+LEC,10.0,0 days 00:01:33.090000,1.0,MEDIUM,10.0,,,False,93.09,Ferrari,S
+LEC,11.0,0 days 00:01:32.670000,1.0,MEDIUM,11.0,,,False,92.67,Ferrari,S
+LEC,12.0,0 days 00:01:32.538000,1.0,MEDIUM,12.0,,,False,92.538,Ferrari,S
+LEC,13.0,0 days 00:01:32.333000,1.0,MEDIUM,13.0,,,False,92.333,Ferrari,S
+LEC,14.0,0 days 00:01:32.589000,1.0,MEDIUM,14.0,,,False,92.589,Ferrari,S
+LEC,15.0,0 days 00:01:32.592000,1.0,MEDIUM,15.0,,,False,92.592,Ferrari,S
+LEC,16.0,0 days 00:01:32.489000,1.0,MEDIUM,16.0,,,False,92.489,Ferrari,S
+LEC,17.0,0 days 00:01:32.158000,1.0,MEDIUM,17.0,,,False,92.158,Ferrari,S
+VER,2.0,0 days 00:01:33.679000,1.0,MEDIUM,5.0,,,False,93.679,Red Bull Racing,S
+VER,3.0,0 days 00:01:33.740000,1.0,MEDIUM,6.0,,,False,93.74,Red Bull Racing,S
+VER,4.0,0 days 00:01:32.973000,1.0,MEDIUM,7.0,,,False,92.973,Red Bull Racing,S
+VER,5.0,0 days 00:01:32.688000,1.0,MEDIUM,8.0,,,False,92.688,Red Bull Racing,S
+VER,6.0,0 days 00:01:32.489000,1.0,MEDIUM,9.0,,,False,92.489,Red Bull Racing,S
+VER,7.0,0 days 00:01:32.393000,1.0,MEDIUM,10.0,,,False,92.393,Red Bull Racing,S
+VER,8.0,0 days 00:01:33.644000,1.0,MEDIUM,11.0,,,False,93.644,Red Bull Racing,S
+VER,9.0,0 days 00:01:33.504000,1.0,MEDIUM,12.0,,,False,93.504,Red Bull Racing,S
+VER,10.0,0 days 00:01:34.051000,1.0,MEDIUM,13.0,,,False,94.051,Red Bull Racing,S
+VER,11.0,0 days 00:01:33.292000,1.0,MEDIUM,14.0,,,False,93.292,Red Bull Racing,S
+VER,12.0,0 days 00:01:32.762000,1.0,MEDIUM,15.0,,,False,92.762,Red Bull Racing,S
+VER,13.0,0 days 00:01:33.123000,1.0,MEDIUM,16.0,,,False,93.123,Red Bull Racing,S
+VER,14.0,0 days 00:01:33.023000,1.0,MEDIUM,17.0,,,False,93.023,Red Bull Racing,S
+VER,15.0,0 days 00:01:33.289000,1.0,MEDIUM,18.0,,,False,93.289,Red Bull Racing,S
+VER,16.0,0 days 00:01:32.981000,1.0,MEDIUM,19.0,,,False,92.981,Red Bull Racing,S
+VER,17.0,0 days 00:01:32.414000,1.0,MEDIUM,20.0,,,False,92.414,Red Bull Racing,S
+PIA,2.0,0 days 00:01:34.619000,1.0,MEDIUM,2.0,,,False,94.619,McLaren,S
+PIA,3.0,0 days 00:01:34.397000,1.0,MEDIUM,3.0,,,False,94.397,McLaren,S
+PIA,4.0,0 days 00:01:34.680000,1.0,MEDIUM,4.0,,,False,94.68,McLaren,S
+PIA,5.0,0 days 00:01:32.812000,1.0,MEDIUM,5.0,,,False,92.812,McLaren,S
+PIA,6.0,0 days 00:01:32.954000,1.0,MEDIUM,6.0,,,False,92.954,McLaren,S
+PIA,7.0,0 days 00:01:32.572000,1.0,MEDIUM,7.0,,,False,92.572,McLaren,S
+PIA,9.0,0 days 00:01:32.919000,1.0,MEDIUM,9.0,,,False,92.919,McLaren,S
+PIA,10.0,0 days 00:01:33.107000,1.0,MEDIUM,10.0,,,False,93.107,McLaren,S
+PIA,12.0,0 days 00:01:33.464000,1.0,MEDIUM,12.0,,,False,93.464,McLaren,S
+PIA,13.0,0 days 00:01:32.707000,1.0,MEDIUM,13.0,,,False,92.707,McLaren,S
+PIA,14.0,0 days 00:01:32.877000,1.0,MEDIUM,14.0,,,False,92.877,McLaren,S
+PIA,15.0,0 days 00:01:33.142000,1.0,MEDIUM,15.0,,,False,93.142,McLaren,S
+PIA,16.0,0 days 00:01:32.740000,1.0,MEDIUM,16.0,,,False,92.74,McLaren,S
+PIA,17.0,0 days 00:01:32.223000,1.0,MEDIUM,17.0,,,False,92.223,McLaren,S
+LAW,2.0,0 days 00:01:35.208000,1.0,MEDIUM,5.0,,,False,95.208,Racing Bulls,S
+LAW,3.0,0 days 00:01:34.693000,1.0,MEDIUM,6.0,,,False,94.693,Racing Bulls,S
+LAW,4.0,0 days 00:01:33.580000,1.0,MEDIUM,7.0,,,False,93.58,Racing Bulls,S
+LAW,5.0,0 days 00:01:34.134000,1.0,MEDIUM,8.0,,,False,94.134,Racing Bulls,S
+LAW,6.0,0 days 00:01:33.828000,1.0,MEDIUM,9.0,,,False,93.828,Racing Bulls,S
+LAW,7.0,0 days 00:01:33.668000,1.0,MEDIUM,10.0,,,False,93.668,Racing Bulls,S
+LAW,8.0,0 days 00:01:33.369000,1.0,MEDIUM,11.0,,,False,93.369,Racing Bulls,S
+LAW,9.0,0 days 00:01:33.737000,1.0,MEDIUM,12.0,,,False,93.737,Racing Bulls,S
+LAW,10.0,0 days 00:01:33.531000,1.0,MEDIUM,13.0,,,False,93.531,Racing Bulls,S
+LAW,11.0,0 days 00:01:33.655000,1.0,MEDIUM,14.0,,,False,93.655,Racing Bulls,S
+LAW,13.0,0 days 00:01:33.775000,1.0,MEDIUM,16.0,,,False,93.775,Racing Bulls,S
+LAW,14.0,0 days 00:01:33.952000,1.0,MEDIUM,17.0,,,False,93.952,Racing Bulls,S
+LAW,15.0,0 days 00:01:34.235000,1.0,MEDIUM,18.0,,,False,94.235,Racing Bulls,S
+LAW,16.0,0 days 00:01:33.051000,1.0,MEDIUM,19.0,,,False,93.051,Racing Bulls,S
+LAW,17.0,0 days 00:01:33.453000,1.0,MEDIUM,20.0,,,False,93.453,Racing Bulls,S
+HAD,2.0,0 days 00:01:35.742000,1.0,MEDIUM,7.0,,,False,95.742,Red Bull Racing,S
+HAD,3.0,0 days 00:01:34.327000,1.0,MEDIUM,8.0,,,False,94.327,Red Bull Racing,S
+HAD,4.0,0 days 00:01:34.287000,1.0,MEDIUM,9.0,,,False,94.287,Red Bull Racing,S
+HAD,5.0,0 days 00:01:34.281000,1.0,MEDIUM,10.0,,,False,94.281,Red Bull Racing,S
+HAD,6.0,0 days 00:01:33.466000,1.0,MEDIUM,11.0,,,False,93.466,Red Bull Racing,S
+HAD,7.0,0 days 00:01:33.539000,1.0,MEDIUM,12.0,,,False,93.539,Red Bull Racing,S
+HAD,8.0,0 days 00:01:33.463000,1.0,MEDIUM,13.0,,,False,93.463,Red Bull Racing,S
+HAD,9.0,0 days 00:01:33,1.0,MEDIUM,14.0,,,False,93.0,Red Bull Racing,S
+HAD,10.0,0 days 00:01:33.547000,1.0,MEDIUM,15.0,,,False,93.547,Red Bull Racing,S
+HAD,11.0,0 days 00:01:33.415000,1.0,MEDIUM,16.0,,,False,93.415,Red Bull Racing,S
+HAD,12.0,0 days 00:01:33.470000,1.0,MEDIUM,17.0,,,False,93.47,Red Bull Racing,S
+HAD,13.0,0 days 00:01:33.464000,1.0,MEDIUM,18.0,,,False,93.464,Red Bull Racing,S
+HAD,14.0,0 days 00:01:33.604000,1.0,MEDIUM,19.0,,,False,93.604,Red Bull Racing,S
+HAD,15.0,0 days 00:01:33.930000,1.0,MEDIUM,20.0,,,False,93.93,Red Bull Racing,S
+HAD,16.0,0 days 00:01:33.445000,1.0,MEDIUM,21.0,,,False,93.445,Red Bull Racing,S
+HAD,17.0,0 days 00:01:33.310000,1.0,MEDIUM,22.0,,,False,93.31,Red Bull Racing,S
+LIN,2.0,0 days 00:01:34.878000,1.0,MEDIUM,5.0,,,False,94.878,Racing Bulls,S
+LIN,3.0,0 days 00:01:34.708000,1.0,MEDIUM,6.0,,,False,94.708,Racing Bulls,S
+LIN,4.0,0 days 00:01:34.282000,1.0,MEDIUM,7.0,,,False,94.282,Racing Bulls,S
+LIN,5.0,0 days 00:01:34.075000,1.0,MEDIUM,8.0,,,False,94.075,Racing Bulls,S
+LIN,6.0,0 days 00:01:34.102000,1.0,MEDIUM,9.0,,,False,94.102,Racing Bulls,S
+LIN,7.0,0 days 00:01:33.807000,1.0,MEDIUM,10.0,,,False,93.807,Racing Bulls,S
+LIN,8.0,0 days 00:01:33.572000,1.0,MEDIUM,11.0,,,False,93.572,Racing Bulls,S
+LIN,9.0,0 days 00:01:34.717000,1.0,MEDIUM,12.0,,,False,94.717,Racing Bulls,S
+LIN,10.0,0 days 00:01:33.977000,1.0,MEDIUM,13.0,,,False,93.977,Racing Bulls,S
+LIN,11.0,0 days 00:01:33.721000,1.0,MEDIUM,14.0,,,False,93.721,Racing Bulls,S
+LIN,12.0,0 days 00:01:33.923000,1.0,MEDIUM,15.0,,,False,93.923,Racing Bulls,S
+LIN,13.0,0 days 00:01:33.859000,1.0,MEDIUM,16.0,,,False,93.859,Racing Bulls,S
+LIN,14.0,0 days 00:01:34.011000,1.0,MEDIUM,17.0,,,False,94.011,Racing Bulls,S
+LIN,15.0,0 days 00:01:34.268000,1.0,MEDIUM,18.0,,,False,94.268,Racing Bulls,S
+LIN,16.0,0 days 00:01:33.848000,1.0,MEDIUM,19.0,,,False,93.848,Racing Bulls,S
+LIN,17.0,0 days 00:01:33.903000,1.0,MEDIUM,20.0,,,False,93.903,Racing Bulls,S
+GAS,2.0,0 days 00:01:35.269000,1.0,MEDIUM,5.0,,,False,95.269,Alpine,S
+GAS,3.0,0 days 00:01:34.649000,1.0,MEDIUM,6.0,,,False,94.649,Alpine,S
+GAS,4.0,0 days 00:01:34.938000,1.0,MEDIUM,7.0,,,False,94.938,Alpine,S
+GAS,5.0,0 days 00:01:35.289000,1.0,MEDIUM,8.0,,,False,95.289,Alpine,S
+GAS,6.0,0 days 00:01:34.173000,1.0,MEDIUM,9.0,,,False,94.173,Alpine,S
+GAS,7.0,0 days 00:01:34.869000,1.0,MEDIUM,10.0,,,False,94.869,Alpine,S
+GAS,8.0,0 days 00:01:33.942000,1.0,MEDIUM,11.0,,,False,93.942,Alpine,S
+GAS,9.0,0 days 00:01:34.520000,1.0,MEDIUM,12.0,,,False,94.52,Alpine,S
+GAS,10.0,0 days 00:01:34.443000,1.0,MEDIUM,13.0,,,False,94.443,Alpine,S
+GAS,11.0,0 days 00:01:34.388000,1.0,MEDIUM,14.0,,,False,94.388,Alpine,S
+GAS,12.0,0 days 00:01:34.355000,1.0,MEDIUM,15.0,,,False,94.355,Alpine,S
+GAS,13.0,0 days 00:01:34.204000,1.0,MEDIUM,16.0,,,False,94.204,Alpine,S
+GAS,14.0,0 days 00:01:34.587000,1.0,MEDIUM,17.0,,,False,94.587,Alpine,S
+GAS,15.0,0 days 00:01:34.554000,1.0,MEDIUM,18.0,,,False,94.554,Alpine,S
+GAS,16.0,0 days 00:01:34.202000,1.0,MEDIUM,19.0,,,False,94.202,Alpine,S
+GAS,17.0,0 days 00:01:33.880000,1.0,MEDIUM,20.0,,,False,93.88,Alpine,S
+COL,2.0,0 days 00:01:35.709000,1.0,MEDIUM,5.0,,,False,95.709,Alpine,S
+COL,3.0,0 days 00:01:34.753000,1.0,MEDIUM,6.0,,,False,94.753,Alpine,S
+COL,4.0,0 days 00:01:34.229000,1.0,MEDIUM,7.0,,,False,94.229,Alpine,S
+COL,5.0,0 days 00:01:34.547000,1.0,MEDIUM,8.0,,,False,94.547,Alpine,S
+COL,6.0,0 days 00:01:35.504000,1.0,MEDIUM,9.0,,,False,95.504,Alpine,S
+COL,7.0,0 days 00:01:34.485000,1.0,MEDIUM,10.0,,,False,94.485,Alpine,S
+COL,8.0,0 days 00:01:34.140000,1.0,MEDIUM,11.0,,,False,94.14,Alpine,S
+COL,9.0,0 days 00:01:33.898000,1.0,MEDIUM,12.0,,,False,93.898,Alpine,S
+COL,10.0,0 days 00:01:34.216000,1.0,MEDIUM,13.0,,,False,94.216,Alpine,S
+COL,11.0,0 days 00:01:34.209000,1.0,MEDIUM,14.0,,,False,94.209,Alpine,S
+COL,12.0,0 days 00:01:34.729000,1.0,MEDIUM,15.0,,,False,94.729,Alpine,S
+COL,13.0,0 days 00:01:34.304000,1.0,MEDIUM,16.0,,,False,94.304,Alpine,S
+COL,14.0,0 days 00:01:34.369000,1.0,MEDIUM,17.0,,,False,94.369,Alpine,S
+COL,15.0,0 days 00:01:34.586000,1.0,MEDIUM,18.0,,,False,94.586,Alpine,S
+COL,16.0,0 days 00:01:33.955000,1.0,MEDIUM,19.0,,,False,93.955,Alpine,S
+COL,17.0,0 days 00:01:33.520000,1.0,MEDIUM,20.0,,,False,93.52,Alpine,S
+BOR,2.0,0 days 00:01:36.219000,1.0,MEDIUM,8.0,,,False,96.219,Audi,S
+BOR,3.0,0 days 00:01:36.060000,1.0,MEDIUM,9.0,,,False,96.06,Audi,S
+BOR,4.0,0 days 00:01:34.989000,1.0,MEDIUM,10.0,,,False,94.989,Audi,S
+BOR,5.0,0 days 00:01:34.661000,1.0,MEDIUM,11.0,,,False,94.661,Audi,S
+BOR,6.0,0 days 00:01:33.528000,1.0,MEDIUM,12.0,,,False,93.528,Audi,S
+BOR,7.0,0 days 00:01:34.295000,1.0,MEDIUM,13.0,,,False,94.295,Audi,S
+BOR,8.0,0 days 00:01:33.904000,1.0,MEDIUM,14.0,,,False,93.904,Audi,S
+BOR,9.0,0 days 00:01:34.102000,1.0,MEDIUM,15.0,,,False,94.102,Audi,S
+BOR,10.0,0 days 00:01:34.299000,1.0,MEDIUM,16.0,,,False,94.299,Audi,S
+BOR,11.0,0 days 00:01:33.722000,1.0,MEDIUM,17.0,,,False,93.722,Audi,S
+BOR,12.0,0 days 00:01:34.275000,1.0,MEDIUM,18.0,,,False,94.275,Audi,S
+BOR,13.0,0 days 00:01:34.226000,1.0,MEDIUM,19.0,,,False,94.226,Audi,S
+BOR,14.0,0 days 00:01:33.868000,1.0,MEDIUM,20.0,,,False,93.868,Audi,S
+BOR,15.0,0 days 00:01:34.027000,1.0,MEDIUM,21.0,,,False,94.027,Audi,S
+BOR,16.0,0 days 00:01:34.231000,1.0,MEDIUM,22.0,,,False,94.231,Audi,S
+BOR,17.0,0 days 00:01:33.506000,1.0,MEDIUM,23.0,,,False,93.506,Audi,S
+BEA,2.0,0 days 00:01:35.607000,1.0,MEDIUM,2.0,,,False,95.607,Haas F1 Team,S
+BEA,3.0,0 days 00:01:36.064000,1.0,MEDIUM,3.0,,,False,96.064,Haas F1 Team,S
+BEA,4.0,0 days 00:01:34.481000,1.0,MEDIUM,4.0,,,False,94.481,Haas F1 Team,S
+BEA,5.0,0 days 00:01:34.355000,1.0,MEDIUM,5.0,,,False,94.355,Haas F1 Team,S
+BEA,6.0,0 days 00:01:34.461000,1.0,MEDIUM,6.0,,,False,94.461,Haas F1 Team,S
+BEA,7.0,0 days 00:01:34.440000,1.0,MEDIUM,7.0,,,False,94.44,Haas F1 Team,S
+BEA,8.0,0 days 00:01:34.388000,1.0,MEDIUM,8.0,,,False,94.388,Haas F1 Team,S
+BEA,9.0,0 days 00:01:34.821000,1.0,MEDIUM,9.0,,,False,94.821,Haas F1 Team,S
+BEA,10.0,0 days 00:01:35.216000,1.0,MEDIUM,10.0,,,False,95.216,Haas F1 Team,S
+BEA,11.0,0 days 00:01:34.969000,1.0,MEDIUM,11.0,,,False,94.969,Haas F1 Team,S
+BEA,12.0,0 days 00:01:34.451000,1.0,MEDIUM,12.0,,,False,94.451,Haas F1 Team,S
+BEA,13.0,0 days 00:01:34.685000,1.0,MEDIUM,13.0,,,False,94.685,Haas F1 Team,S
+BEA,14.0,0 days 00:01:34.757000,1.0,MEDIUM,14.0,,,False,94.757,Haas F1 Team,S
+BEA,15.0,0 days 00:01:34.746000,1.0,MEDIUM,15.0,,,False,94.746,Haas F1 Team,S
+BEA,16.0,0 days 00:01:34.330000,1.0,MEDIUM,16.0,,,False,94.33,Haas F1 Team,S
+BEA,17.0,0 days 00:01:33.574000,1.0,MEDIUM,17.0,,,False,93.574,Haas F1 Team,S
+HUL,2.0,0 days 00:01:36.654000,1.0,MEDIUM,8.0,,,False,96.654,Audi,S
+HUL,3.0,0 days 00:01:35.769000,1.0,MEDIUM,9.0,,,False,95.769,Audi,S
+HUL,4.0,0 days 00:01:34.875000,1.0,MEDIUM,10.0,,,False,94.875,Audi,S
+HUL,5.0,0 days 00:01:34.211000,1.0,MEDIUM,11.0,,,False,94.211,Audi,S
+HUL,6.0,0 days 00:01:34.104000,1.0,MEDIUM,12.0,,,False,94.104,Audi,S
+HUL,7.0,0 days 00:01:33.866000,1.0,MEDIUM,13.0,,,False,93.866,Audi,S
+HUL,8.0,0 days 00:01:33.964000,1.0,MEDIUM,14.0,,,False,93.964,Audi,S
+HUL,9.0,0 days 00:01:33.666000,1.0,MEDIUM,15.0,,,False,93.666,Audi,S
+HUL,10.0,0 days 00:01:34.870000,1.0,MEDIUM,16.0,,,False,94.87,Audi,S
+HUL,11.0,0 days 00:01:34.294000,1.0,MEDIUM,17.0,,,False,94.294,Audi,S
+HUL,12.0,0 days 00:01:33.988000,1.0,MEDIUM,18.0,,,False,93.988,Audi,S
+HUL,13.0,0 days 00:01:34,1.0,MEDIUM,19.0,,,False,94.0,Audi,S
+HUL,14.0,0 days 00:01:34.014000,1.0,MEDIUM,20.0,,,False,94.014,Audi,S
+HUL,15.0,0 days 00:01:34.735000,1.0,MEDIUM,21.0,,,False,94.735,Audi,S
+HUL,16.0,0 days 00:01:33.925000,1.0,MEDIUM,22.0,,,False,93.925,Audi,S
+HUL,17.0,0 days 00:01:33.497000,1.0,MEDIUM,23.0,,,False,93.497,Audi,S
+OCO,2.0,0 days 00:01:36.983000,1.0,MEDIUM,2.0,,,False,96.983,Haas F1 Team,S
+OCO,3.0,0 days 00:01:36,1.0,MEDIUM,3.0,,,False,96.0,Haas F1 Team,S
+OCO,4.0,0 days 00:01:35.014000,1.0,MEDIUM,4.0,,,False,95.014,Haas F1 Team,S
+OCO,5.0,0 days 00:01:34.639000,1.0,MEDIUM,5.0,,,False,94.639,Haas F1 Team,S
+OCO,6.0,0 days 00:01:34.692000,1.0,MEDIUM,6.0,,,False,94.692,Haas F1 Team,S
+OCO,7.0,0 days 00:01:34.442000,1.0,MEDIUM,7.0,,,False,94.442,Haas F1 Team,S
+OCO,8.0,0 days 00:01:34.602000,1.0,MEDIUM,8.0,,,False,94.602,Haas F1 Team,S
+OCO,9.0,0 days 00:01:34.399000,1.0,MEDIUM,9.0,,,False,94.399,Haas F1 Team,S
+OCO,10.0,0 days 00:01:35.178000,1.0,MEDIUM,10.0,,,False,95.178,Haas F1 Team,S
+OCO,11.0,0 days 00:01:34.673000,1.0,MEDIUM,11.0,,,False,94.673,Haas F1 Team,S
+OCO,12.0,0 days 00:01:34.593000,1.0,MEDIUM,12.0,,,False,94.593,Haas F1 Team,S
+OCO,13.0,0 days 00:01:34.703000,1.0,MEDIUM,13.0,,,False,94.703,Haas F1 Team,S
+OCO,14.0,0 days 00:01:34.716000,1.0,MEDIUM,14.0,,,False,94.716,Haas F1 Team,S
+OCO,15.0,0 days 00:01:34.730000,1.0,MEDIUM,15.0,,,False,94.73,Haas F1 Team,S
+OCO,16.0,0 days 00:01:34.490000,1.0,MEDIUM,16.0,,,False,94.49,Haas F1 Team,S
+OCO,17.0,0 days 00:01:34.465000,1.0,MEDIUM,17.0,,,False,94.465,Haas F1 Team,S
+SAI,2.0,0 days 00:01:36.776000,1.0,MEDIUM,2.0,,,False,96.776,Williams,S
+SAI,3.0,0 days 00:01:35.861000,1.0,MEDIUM,3.0,,,False,95.861,Williams,S
+SAI,4.0,0 days 00:01:35.338000,1.0,MEDIUM,4.0,,,False,95.338,Williams,S
+SAI,5.0,0 days 00:01:34.571000,1.0,MEDIUM,5.0,,,False,94.571,Williams,S
+SAI,6.0,0 days 00:01:34.521000,1.0,MEDIUM,6.0,,,False,94.521,Williams,S
+SAI,7.0,0 days 00:01:34.406000,1.0,MEDIUM,7.0,,,False,94.406,Williams,S
+SAI,8.0,0 days 00:01:34.789000,1.0,MEDIUM,8.0,,,False,94.789,Williams,S
+SAI,9.0,0 days 00:01:34.252000,1.0,MEDIUM,9.0,,,False,94.252,Williams,S
+SAI,10.0,0 days 00:01:34.756000,1.0,MEDIUM,10.0,,,False,94.756,Williams,S
+SAI,11.0,0 days 00:01:34.752000,1.0,MEDIUM,11.0,,,False,94.752,Williams,S
+SAI,12.0,0 days 00:01:34.638000,1.0,MEDIUM,12.0,,,False,94.638,Williams,S
+SAI,13.0,0 days 00:01:34.461000,1.0,MEDIUM,13.0,,,False,94.461,Williams,S
+SAI,14.0,0 days 00:01:34.815000,1.0,MEDIUM,14.0,,,False,94.815,Williams,S
+SAI,15.0,0 days 00:01:35,1.0,MEDIUM,15.0,,,False,95.0,Williams,S
+SAI,16.0,0 days 00:01:34.274000,1.0,MEDIUM,16.0,,,False,94.274,Williams,S
+SAI,17.0,0 days 00:01:34.186000,1.0,MEDIUM,17.0,,,False,94.186,Williams,S
+ALB,2.0,0 days 00:01:37.392000,1.0,MEDIUM,2.0,,,False,97.392,Williams,S
+ALB,3.0,0 days 00:01:35.322000,1.0,MEDIUM,3.0,,,False,95.322,Williams,S
+ALB,4.0,0 days 00:01:34.576000,1.0,MEDIUM,4.0,,,False,94.576,Williams,S
+ALB,5.0,0 days 00:01:34.428000,1.0,MEDIUM,5.0,,,False,94.428,Williams,S
+ALB,6.0,0 days 00:01:34.656000,1.0,MEDIUM,6.0,,,False,94.656,Williams,S
+ALB,7.0,0 days 00:01:34.373000,1.0,MEDIUM,7.0,,,False,94.373,Williams,S
+ALB,8.0,0 days 00:01:34.427000,1.0,MEDIUM,8.0,,,False,94.427,Williams,S
+ALB,9.0,0 days 00:01:34.300000,1.0,MEDIUM,9.0,,,False,94.3,Williams,S
+ALB,10.0,0 days 00:01:34.604000,1.0,MEDIUM,10.0,,,False,94.604,Williams,S
+ALB,11.0,0 days 00:01:34.377000,1.0,MEDIUM,11.0,,,False,94.377,Williams,S
+ALB,12.0,0 days 00:01:34.407000,1.0,MEDIUM,12.0,,,False,94.407,Williams,S
+ALB,13.0,0 days 00:01:34.308000,1.0,MEDIUM,13.0,,,False,94.308,Williams,S
+ALB,14.0,0 days 00:01:34.709000,1.0,MEDIUM,14.0,,,False,94.709,Williams,S
+ALB,15.0,0 days 00:01:34.790000,1.0,MEDIUM,15.0,,,False,94.79,Williams,S
+ALB,16.0,0 days 00:01:34.108000,1.0,MEDIUM,16.0,,,False,94.108,Williams,S
+ALB,17.0,0 days 00:01:33.989000,1.0,MEDIUM,17.0,,,False,93.989,Williams,S
+BOT,2.0,0 days 00:01:38.161000,1.0,SOFT,2.0,,,False,98.161,Cadillac,S
+BOT,3.0,0 days 00:01:37.616000,1.0,SOFT,3.0,,,False,97.616,Cadillac,S
+BOT,4.0,0 days 00:01:36.949000,1.0,SOFT,4.0,,,False,96.949,Cadillac,S
+BOT,5.0,0 days 00:01:35.770000,1.0,SOFT,5.0,,,False,95.77,Cadillac,S
+BOT,6.0,0 days 00:01:35.677000,1.0,SOFT,6.0,,,False,95.677,Cadillac,S
+BOT,7.0,0 days 00:01:35.593000,1.0,SOFT,7.0,,,False,95.593,Cadillac,S
+BOT,8.0,0 days 00:01:35.504000,1.0,SOFT,8.0,,,False,95.504,Cadillac,S
+BOT,9.0,0 days 00:01:35.647000,1.0,SOFT,9.0,,,False,95.647,Cadillac,S
+BOT,10.0,0 days 00:01:36.039000,1.0,SOFT,10.0,,,False,96.039,Cadillac,S
+BOT,11.0,0 days 00:01:36.703000,1.0,SOFT,11.0,,,False,96.703,Cadillac,S
+BOT,12.0,0 days 00:01:36.337000,1.0,SOFT,12.0,,,False,96.337,Cadillac,S
+BOT,13.0,0 days 00:01:36.275000,1.0,SOFT,13.0,,,False,96.275,Cadillac,S
+BOT,14.0,0 days 00:01:36.220000,1.0,SOFT,14.0,,,False,96.22,Cadillac,S
+BOT,15.0,0 days 00:01:36.453000,1.0,SOFT,15.0,,,False,96.453,Cadillac,S
+BOT,16.0,0 days 00:01:36.156000,1.0,SOFT,16.0,,,False,96.156,Cadillac,S
+BOT,17.0,0 days 00:01:35.371000,1.0,SOFT,17.0,,,False,95.371,Cadillac,S
+ALO,3.0,0 days 00:01:36.896000,1.0,SOFT,3.0,,,False,96.896,Aston Martin,S
+ALO,4.0,0 days 00:01:36.838000,1.0,SOFT,4.0,,,False,96.838,Aston Martin,S
+ALO,5.0,0 days 00:01:36.557000,1.0,SOFT,5.0,,,False,96.557,Aston Martin,S
+ALO,6.0,0 days 00:01:36.688000,1.0,SOFT,6.0,,,False,96.688,Aston Martin,S
+ALO,7.0,0 days 00:01:36.850000,1.0,SOFT,7.0,,,False,96.85,Aston Martin,S
+ALO,8.0,0 days 00:01:36.301000,1.0,SOFT,8.0,,,False,96.301,Aston Martin,S
+ALO,9.0,0 days 00:01:37.206000,1.0,SOFT,9.0,,,False,97.206,Aston Martin,S
+ALO,10.0,0 days 00:01:37.104000,1.0,SOFT,10.0,,,False,97.104,Aston Martin,S
+ALO,11.0,0 days 00:01:37.365000,1.0,SOFT,11.0,,,False,97.365,Aston Martin,S
+ALO,12.0,0 days 00:01:37.370000,1.0,SOFT,12.0,,,False,97.37,Aston Martin,S
+ALO,13.0,0 days 00:01:36.999000,1.0,SOFT,13.0,,,False,96.999,Aston Martin,S
+ALO,14.0,0 days 00:01:36.988000,1.0,SOFT,14.0,,,False,96.988,Aston Martin,S
+ALO,15.0,0 days 00:01:37.279000,1.0,SOFT,15.0,,,False,97.279,Aston Martin,S
+ALO,16.0,0 days 00:01:37.062000,1.0,SOFT,16.0,,,False,97.062,Aston Martin,S
+ALO,17.0,0 days 00:01:38.019000,1.0,SOFT,17.0,,,False,98.019,Aston Martin,S
+STR,2.0,0 days 00:01:39.835000,1.0,SOFT,2.0,,,False,99.835,Aston Martin,S
+STR,3.0,0 days 00:01:37.694000,1.0,SOFT,3.0,,,False,97.694,Aston Martin,S
+STR,4.0,0 days 00:01:37.091000,1.0,SOFT,4.0,,,False,97.091,Aston Martin,S
+STR,5.0,0 days 00:01:36.965000,1.0,SOFT,5.0,,,False,96.965,Aston Martin,S
+STR,6.0,0 days 00:01:36.929000,1.0,SOFT,6.0,,,False,96.929,Aston Martin,S
+STR,7.0,0 days 00:01:36.776000,1.0,SOFT,7.0,,,False,96.776,Aston Martin,S
+STR,8.0,0 days 00:01:37.648000,1.0,SOFT,8.0,,,False,97.648,Aston Martin,S
+STR,9.0,0 days 00:01:37.404000,1.0,SOFT,9.0,,,False,97.404,Aston Martin,S
+STR,11.0,0 days 00:01:37.540000,1.0,SOFT,11.0,,,False,97.54,Aston Martin,S
+STR,12.0,0 days 00:01:37.549000,1.0,SOFT,12.0,,,False,97.549,Aston Martin,S
+STR,16.0,0 days 00:01:35.028000,2.0,MEDIUM,7.0,,,False,95.028,Aston Martin,S
+PER,4.0,0 days 00:01:35.447000,2.0,MEDIUM,4.0,,,False,95.447,Cadillac,S
+PER,5.0,0 days 00:01:35.411000,2.0,MEDIUM,5.0,,,False,95.411,Cadillac,S
+PER,6.0,0 days 00:01:35.796000,2.0,MEDIUM,6.0,,,False,95.796,Cadillac,S
+PER,7.0,0 days 00:01:35.228000,2.0,MEDIUM,7.0,,,False,95.228,Cadillac,S
+PER,8.0,0 days 00:01:35.053000,2.0,MEDIUM,8.0,,,False,95.053,Cadillac,S
+PER,9.0,0 days 00:01:35.844000,2.0,MEDIUM,9.0,,,False,95.844,Cadillac,S
+PER,10.0,0 days 00:01:35.418000,2.0,MEDIUM,10.0,,,False,95.418,Cadillac,S
+PER,11.0,0 days 00:01:35.444000,2.0,MEDIUM,11.0,,,False,95.444,Cadillac,S
+PER,12.0,0 days 00:01:38.686000,2.0,MEDIUM,12.0,,,False,98.686,Cadillac,S
+PER,13.0,0 days 00:01:35.357000,2.0,MEDIUM,13.0,,,False,95.357,Cadillac,S
+PER,14.0,0 days 00:01:43.247000,2.0,MEDIUM,14.0,,,False,103.247,Cadillac,S
+PER,15.0,0 days 00:01:35.292000,2.0,MEDIUM,15.0,,,False,95.292,Cadillac,S
+PER,16.0,0 days 00:01:34.528000,2.0,MEDIUM,16.0,,,False,94.528,Cadillac,S
+ANT,2.0,0 days 00:01:29.719000,1.0,SOFT,5.0,,,False,89.719,Mercedes,Q
+ANT,5.0,0 days 00:01:30.261000,2.0,SOFT,9.0,,,False,90.261,Mercedes,Q
+ANT,9.0,0 days 00:01:29.043000,3.0,SOFT,3.0,,,False,89.043,Mercedes,Q
+ANT,12.0,0 days 00:01:28.493000,4.0,SOFT,2.0,,,False,88.493,Mercedes,Q
+ANT,15.0,0 days 00:01:28.385000,5.0,SOFT,2.0,,,False,88.385,Mercedes,Q
+ANT,18.0,0 days 00:01:28.111000,6.0,SOFT,2.0,,,False,88.111,Mercedes,Q
+LEC,2.0,0 days 00:01:29.534000,1.0,SOFT,5.0,,,False,89.534,Ferrari,Q
+LEC,3.0,0 days 00:02:02.816000,1.0,SOFT,6.0,,,False,122.816,Ferrari,Q
+LEC,4.0,0 days 00:01:54.377000,1.0,SOFT,7.0,,,False,114.377,Ferrari,Q
+LEC,5.0,0 days 00:01:29.673000,1.0,SOFT,8.0,,,False,89.673,Ferrari,Q
+LEC,8.0,0 days 00:01:29.069000,2.0,SOFT,2.0,,,False,89.069,Ferrari,Q
+LEC,11.0,0 days 00:01:28.626000,3.0,SOFT,2.0,,,False,88.626,Ferrari,Q
+LEC,14.0,0 days 00:01:28.620000,4.0,SOFT,2.0,,,False,88.62,Ferrari,Q
+LEC,17.0,0 days 00:01:28.286000,5.0,SOFT,2.0,,,False,88.286,Ferrari,Q
+HAM,2.0,0 days 00:01:29.644000,1.0,SOFT,5.0,,,False,89.644,Ferrari,Q
+HAM,3.0,0 days 00:02:04.566000,1.0,SOFT,6.0,,,False,124.566,Ferrari,Q
+HAM,4.0,0 days 00:02:06.030000,1.0,SOFT,7.0,,,False,126.03,Ferrari,Q
+HAM,7.0,0 days 00:01:28.864000,2.0,SOFT,2.0,,,False,88.864,Ferrari,Q
+HAM,10.0,0 days 00:01:28.864000,3.0,SOFT,2.0,,,False,88.864,Ferrari,Q
+HAM,13.0,0 days 00:01:28.591000,4.0,SOFT,2.0,,,False,88.591,Ferrari,Q
+HAM,16.0,0 days 00:01:28.458000,5.0,SOFT,2.0,,,False,88.458,Ferrari,Q
+RUS,4.0,0 days 00:01:29.985000,2.0,SOFT,2.0,,,False,89.985,Mercedes,Q
+RUS,7.0,0 days 00:01:28.920000,3.0,SOFT,2.0,,,False,88.92,Mercedes,Q
+RUS,10.0,0 days 00:01:29.567000,4.0,SOFT,5.0,,,False,89.567,Mercedes,Q
+RUS,13.0,0 days 00:01:28.481000,5.0,SOFT,2.0,,,False,88.481,Mercedes,Q
+RUS,16.0,0 days 00:01:28.686000,6.0,SOFT,2.0,,,False,88.686,Mercedes,Q
+HAD,2.0,0 days 00:01:30.427000,1.0,SOFT,5.0,,,False,90.427,Red Bull Racing,Q
+HAD,5.0,0 days 00:01:29.276000,2.0,SOFT,2.0,,,False,89.276,Red Bull Racing,Q
+HAD,8.0,0 days 00:01:29.183000,3.0,SOFT,5.0,,,False,89.183,Red Bull Racing,Q
+HAD,11.0,0 days 00:01:29.069000,4.0,SOFT,2.0,,,False,89.069,Red Bull Racing,Q
+HAD,14.0,0 days 00:01:28.757000,5.0,SOFT,2.0,,,False,88.757,Red Bull Racing,Q
+HAD,17.0,0 days 00:01:28.746000,6.0,SOFT,2.0,,,False,88.746,Red Bull Racing,Q
+NOR,2.0,0 days 00:01:30.186000,1.0,SOFT,5.0,,,False,90.186,McLaren,Q
+NOR,7.0,0 days 00:01:29.857000,3.0,SOFT,4.0,,,False,89.857,McLaren,Q
+NOR,10.0,0 days 00:01:29.383000,4.0,SOFT,2.0,,,False,89.383,McLaren,Q
+NOR,13.0,0 days 00:01:29.315000,5.0,SOFT,2.0,,,False,89.315,McLaren,Q
+NOR,16.0,0 days 00:01:28.877000,6.0,SOFT,2.0,,,False,88.877,McLaren,Q
+VER,2.0,0 days 00:01:30.219000,1.0,SOFT,5.0,,,False,90.219,Red Bull Racing,Q
+VER,5.0,0 days 00:01:29.549000,2.0,SOFT,2.0,,,False,89.549,Red Bull Racing,Q
+VER,8.0,0 days 00:01:29.308000,3.0,SOFT,5.0,,,False,89.308,Red Bull Racing,Q
+VER,11.0,0 days 00:01:29.113000,4.0,SOFT,2.0,,,False,89.113,Red Bull Racing,Q
+VER,14.0,0 days 00:01:29.151000,5.0,SOFT,2.0,,,False,89.151,Red Bull Racing,Q
+VER,17.0,0 days 00:01:28.893000,6.0,SOFT,2.0,,,False,88.893,Red Bull Racing,Q
+PIA,2.0,0 days 00:01:30.558000,1.0,SOFT,5.0,,,False,90.558,McLaren,Q
+PIA,5.0,0 days 00:01:29.971000,2.0,SOFT,2.0,,,False,89.971,McLaren,Q
+PIA,8.0,0 days 00:01:29.965000,3.0,SOFT,5.0,,,False,89.965,McLaren,Q
+PIA,11.0,0 days 00:01:29.218000,4.0,SOFT,2.0,,,False,89.218,McLaren,Q
+PIA,14.0,0 days 00:01:29.231000,5.0,SOFT,2.0,,,False,89.231,McLaren,Q
+PIA,17.0,0 days 00:01:29.032000,6.0,SOFT,2.0,,,False,89.032,McLaren,Q
+LIN,4.0,0 days 00:01:29.892000,2.0,SOFT,2.0,,,False,89.892,Racing Bulls,Q
+LIN,7.0,0 days 00:01:29.661000,3.0,SOFT,2.0,,,False,89.661,Racing Bulls,Q
+LIN,10.0,0 days 00:01:29.324000,4.0,SOFT,2.0,,,False,89.324,Racing Bulls,Q
+LIN,13.0,0 days 00:01:29.337000,5.0,SOFT,2.0,,,False,89.337,Racing Bulls,Q
+LIN,16.0,0 days 00:01:29.305000,6.0,SOFT,2.0,,,False,89.305,Racing Bulls,Q
+LAW,2.0,0 days 00:01:32.836000,1.0,SOFT,5.0,,,False,92.836,Racing Bulls,Q
+LAW,5.0,0 days 00:01:30,2.0,SOFT,2.0,,,False,90.0,Racing Bulls,Q
+LAW,8.0,0 days 00:01:29.300000,3.0,SOFT,2.0,,,False,89.3,Racing Bulls,Q
+LAW,11.0,0 days 00:01:29.703000,4.0,SOFT,2.0,,,False,89.703,Racing Bulls,Q
+LAW,14.0,0 days 00:01:29.429000,5.0,SOFT,2.0,,,False,89.429,Racing Bulls,Q
+LAW,19.0,0 days 00:01:29.716000,7.0,SOFT,2.0,,,False,89.716,Racing Bulls,Q
+BOR,3.0,0 days 00:01:30.269000,2.0,SOFT,2.0,,,False,90.269,Audi,Q
+BOR,6.0,0 days 00:01:29.916000,3.0,SOFT,2.0,,,False,89.916,Audi,Q
+BOR,9.0,0 days 00:01:29.461000,4.0,SOFT,2.0,,,False,89.461,Audi,Q
+GAS,2.0,0 days 00:01:31.086000,1.0,SOFT,2.0,,,False,91.086,Alpine,Q
+GAS,5.0,0 days 00:01:30.345000,2.0,SOFT,2.0,,,False,90.345,Alpine,Q
+GAS,8.0,0 days 00:01:30.113000,3.0,SOFT,2.0,,,False,90.113,Alpine,Q
+GAS,11.0,0 days 00:01:30.063000,4.0,SOFT,2.0,,,False,90.063,Alpine,Q
+HUL,2.0,0 days 00:01:31.508000,1.0,MEDIUM,8.0,,,False,91.508,Audi,Q
+HUL,5.0,0 days 00:01:30.079000,2.0,SOFT,2.0,,,False,90.079,Audi,Q
+HUL,8.0,0 days 00:01:29.539000,3.0,SOFT,2.0,,,False,89.539,Audi,Q
+HUL,14.0,0 days 00:01:30.076000,5.0,SOFT,2.0,,,False,90.076,Audi,Q
+BEA,2.0,0 days 00:01:31.315000,1.0,SOFT,2.0,,,False,91.315,Haas F1 Team,Q
+BEA,5.0,0 days 00:01:30.758000,2.0,SOFT,2.0,,,False,90.758,Haas F1 Team,Q
+BEA,8.0,0 days 00:01:30.570000,3.0,SOFT,2.0,,,False,90.57,Haas F1 Team,Q
+BEA,11.0,0 days 00:01:30.588000,4.0,SOFT,2.0,,,False,90.588,Haas F1 Team,Q
+BEA,14.0,0 days 00:01:30.501000,5.0,SOFT,2.0,,,False,90.501,Haas F1 Team,Q
+SAI,5.0,0 days 00:01:31.052000,2.0,SOFT,2.0,,,False,91.052,Williams,Q
+SAI,8.0,0 days 00:01:30.562000,3.0,SOFT,2.0,,,False,90.562,Williams,Q
+SAI,11.0,0 days 00:01:30.825000,4.0,SOFT,2.0,,,False,90.825,Williams,Q
+SAI,14.0,0 days 00:01:30.623000,5.0,SOFT,2.0,,,False,90.623,Williams,Q
+ALB,4.0,0 days 00:01:30.666000,2.0,SOFT,2.0,,,False,90.666,Williams,Q
+ALB,7.0,0 days 00:01:30.638000,3.0,SOFT,2.0,,,False,90.638,Williams,Q
+ALB,10.0,0 days 00:01:31.341000,4.0,SOFT,2.0,,,False,91.341,Williams,Q
+OCO,2.0,0 days 00:01:31.648000,1.0,SOFT,2.0,,,False,91.648,Haas F1 Team,Q
+OCO,5.0,0 days 00:01:30.702000,2.0,SOFT,2.0,,,False,90.702,Haas F1 Team,Q
+OCO,8.0,0 days 00:01:30.680000,3.0,SOFT,2.0,,,False,90.68,Haas F1 Team,Q
+BOT,4.0,0 days 00:01:32.105000,2.0,SOFT,2.0,,,False,92.105,Cadillac,Q
+BOT,7.0,0 days 00:01:31.227000,3.0,SOFT,2.0,,,False,91.227,Cadillac,Q
+COL,2.0,0 days 00:01:31.321000,1.0,SOFT,2.0,,,False,91.321,Alpine,Q
+PER,2.0,0 days 00:01:32.199000,1.0,SOFT,2.0,,,False,92.199,Cadillac,Q
+PER,5.0,0 days 00:01:31.940000,2.0,SOFT,2.0,,,False,91.94,Cadillac,Q
+PER,8.0,0 days 00:01:31.451000,3.0,SOFT,2.0,,,False,91.451,Cadillac,Q
+STR,2.0,0 days 00:01:33.835000,1.0,SOFT,2.0,,,False,93.835,Aston Martin,Q
+STR,5.0,0 days 00:01:33.577000,2.0,SOFT,2.0,,,False,93.577,Aston Martin,Q
+STR,8.0,0 days 00:01:32.863000,3.0,SOFT,2.0,,,False,92.863,Aston Martin,Q
+ALO,4.0,0 days 00:02:03.715000,2.0,SOFT,2.0,,,False,123.715,Aston Martin,Q
+ALO,5.0,0 days 00:01:33.025000,2.0,SOFT,3.0,,,False,93.025,Aston Martin,Q
+NOR,1.0,0 days 00:01:40.454000,1.0,MEDIUM,1.0,,,False,100.454,McLaren,R
+NOR,2.0,0 days 00:01:34.836000,1.0,MEDIUM,2.0,,,False,94.836,McLaren,R
+NOR,3.0,0 days 00:01:35.241000,1.0,MEDIUM,3.0,,,False,95.241,McLaren,R
+NOR,4.0,0 days 00:01:35.116000,1.0,MEDIUM,4.0,,,False,95.116,McLaren,R
+NOR,5.0,0 days 00:01:35.154000,1.0,MEDIUM,5.0,,,False,95.154,McLaren,R
+NOR,6.0,0 days 00:01:34.875000,1.0,MEDIUM,6.0,,,False,94.875,McLaren,R
+NOR,7.0,0 days 00:01:35.086000,1.0,MEDIUM,7.0,,,False,95.086,McLaren,R
+NOR,8.0,0 days 00:01:35.281000,1.0,MEDIUM,8.0,,,False,95.281,McLaren,R
+NOR,9.0,0 days 00:01:35.620000,1.0,MEDIUM,9.0,,,False,95.62,McLaren,R
+NOR,10.0,0 days 00:01:35.286000,1.0,MEDIUM,10.0,,,False,95.286,McLaren,R
+NOR,11.0,0 days 00:01:35.318000,1.0,MEDIUM,11.0,,,False,95.318,McLaren,R
+NOR,12.0,0 days 00:01:35.442000,1.0,MEDIUM,12.0,,,False,95.442,McLaren,R
+NOR,13.0,0 days 00:01:35.147000,1.0,MEDIUM,13.0,,,False,95.147,McLaren,R
+NOR,14.0,0 days 00:01:35.090000,1.0,MEDIUM,14.0,,,False,95.09,McLaren,R
+NOR,15.0,0 days 00:01:35.140000,1.0,MEDIUM,15.0,,,False,95.14,McLaren,R
+NOR,17.0,0 days 00:01:35.716000,1.0,MEDIUM,17.0,,,False,95.716,McLaren,R
+NOR,18.0,0 days 00:01:34.741000,1.0,MEDIUM,18.0,,,False,94.741,McLaren,R
+NOR,19.0,0 days 00:01:34.581000,1.0,MEDIUM,19.0,,,False,94.581,McLaren,R
+NOR,20.0,0 days 00:01:34.722000,1.0,MEDIUM,20.0,,,False,94.722,McLaren,R
+NOR,21.0,0 days 00:01:34.580000,1.0,MEDIUM,21.0,,,False,94.58,McLaren,R
+NOR,22.0,0 days 00:01:45.666000,1.0,MEDIUM,22.0,,,False,105.666,McLaren,R
+NOR,23.0,0 days 00:01:34.730000,1.0,MEDIUM,23.0,,,False,94.73,McLaren,R
+NOR,24.0,0 days 00:01:34.882000,1.0,MEDIUM,24.0,,,False,94.882,McLaren,R
+NOR,25.0,0 days 00:01:34.519000,1.0,MEDIUM,25.0,,,False,94.519,McLaren,R
+NOR,26.0,0 days 00:01:34.724000,1.0,MEDIUM,26.0,,,False,94.724,McLaren,R
+NOR,27.0,0 days 00:01:34.525000,1.0,MEDIUM,27.0,,,False,94.525,McLaren,R
+NOR,30.0,0 days 00:01:32.901000,2.0,HARD,2.0,,,False,92.901,McLaren,R
+NOR,31.0,0 days 00:01:33.454000,2.0,HARD,3.0,,,False,93.454,McLaren,R
+NOR,32.0,0 days 00:01:33.196000,2.0,HARD,4.0,,,False,93.196,McLaren,R
+NOR,33.0,0 days 00:01:33.330000,2.0,HARD,5.0,,,False,93.33,McLaren,R
+NOR,34.0,0 days 00:01:33.468000,2.0,HARD,6.0,,,False,93.468,McLaren,R
+NOR,35.0,0 days 00:01:33.532000,2.0,HARD,7.0,,,False,93.532,McLaren,R
+NOR,36.0,0 days 00:01:33.514000,2.0,HARD,8.0,,,False,93.514,McLaren,R
+NOR,37.0,0 days 00:01:33.913000,2.0,HARD,9.0,,,False,93.913,McLaren,R
+NOR,40.0,0 days 00:01:32.759000,3.0,MEDIUM,8.0,,,False,92.759,McLaren,R
+NOR,41.0,0 days 00:01:33.022000,3.0,MEDIUM,9.0,,,False,93.022,McLaren,R
+NOR,42.0,0 days 00:01:33.302000,3.0,MEDIUM,10.0,,,False,93.302,McLaren,R
+NOR,43.0,0 days 00:01:33.167000,3.0,MEDIUM,11.0,,,False,93.167,McLaren,R
+NOR,44.0,0 days 00:01:32.775000,3.0,MEDIUM,12.0,,,False,92.775,McLaren,R
+NOR,45.0,0 days 00:01:32.625000,3.0,MEDIUM,13.0,,,False,92.625,McLaren,R
+NOR,46.0,0 days 00:01:33.028000,3.0,MEDIUM,14.0,,,False,93.028,McLaren,R
+NOR,47.0,0 days 00:01:38.834000,3.0,MEDIUM,15.0,,,False,98.834,McLaren,R
+NOR,50.0,0 days 00:02:24.647000,4.0,SOFT,5.0,,,False,144.647,McLaren,R
+NOR,52.0,0 days 00:02:22.749000,4.0,SOFT,7.0,,,False,142.749,McLaren,R
+GAS,1.0,0 days 00:01:45.047000,1.0,MEDIUM,1.0,,,False,105.047,Alpine,R
+GAS,2.0,0 days 00:01:37.382000,1.0,MEDIUM,2.0,,,False,97.382,Alpine,R
+GAS,3.0,0 days 00:01:36.022000,1.0,MEDIUM,3.0,,,False,96.022,Alpine,R
+GAS,4.0,0 days 00:01:36.294000,1.0,MEDIUM,4.0,,,False,96.294,Alpine,R
+GAS,5.0,0 days 00:01:37.169000,1.0,MEDIUM,5.0,,,False,97.169,Alpine,R
+GAS,6.0,0 days 00:01:36.336000,1.0,MEDIUM,6.0,,,False,96.336,Alpine,R
+GAS,7.0,0 days 00:01:37.056000,1.0,MEDIUM,7.0,,,False,97.056,Alpine,R
+GAS,8.0,0 days 00:01:37.256000,1.0,MEDIUM,8.0,,,False,97.256,Alpine,R
+GAS,9.0,0 days 00:01:36.887000,1.0,MEDIUM,9.0,,,False,96.887,Alpine,R
+GAS,10.0,0 days 00:01:36.162000,1.0,MEDIUM,10.0,,,False,96.162,Alpine,R
+GAS,11.0,0 days 00:01:36.225000,1.0,MEDIUM,11.0,,,False,96.225,Alpine,R
+GAS,12.0,0 days 00:01:36.165000,1.0,MEDIUM,12.0,,,False,96.165,Alpine,R
+GAS,13.0,0 days 00:01:36.450000,1.0,MEDIUM,13.0,,,False,96.45,Alpine,R
+GAS,14.0,0 days 00:01:36.146000,1.0,MEDIUM,14.0,,,False,96.146,Alpine,R
+GAS,15.0,0 days 00:01:35.989000,1.0,MEDIUM,15.0,,,False,95.989,Alpine,R
+GAS,16.0,0 days 00:01:36.296000,1.0,MEDIUM,16.0,,,False,96.296,Alpine,R
+GAS,17.0,0 days 00:01:36.175000,1.0,MEDIUM,17.0,,,False,96.175,Alpine,R
+GAS,19.0,0 days 00:01:35.953000,1.0,MEDIUM,19.0,,,False,95.953,Alpine,R
+GAS,20.0,0 days 00:01:35.675000,1.0,MEDIUM,20.0,,,False,95.675,Alpine,R
+GAS,21.0,0 days 00:01:39.978000,1.0,MEDIUM,21.0,,,False,99.978,Alpine,R
+GAS,22.0,0 days 00:01:41.621000,1.0,MEDIUM,22.0,,,False,101.621,Alpine,R
+GAS,25.0,0 days 00:01:34.576000,2.0,HARD,2.0,,,False,94.576,Alpine,R
+GAS,26.0,0 days 00:01:35.614000,2.0,HARD,3.0,,,False,95.614,Alpine,R
+GAS,27.0,0 days 00:01:34.731000,2.0,HARD,4.0,,,False,94.731,Alpine,R
+GAS,28.0,0 days 00:01:34.618000,2.0,HARD,5.0,,,False,94.618,Alpine,R
+GAS,29.0,0 days 00:01:34.437000,2.0,HARD,6.0,,,False,94.437,Alpine,R
+GAS,30.0,0 days 00:01:34.619000,2.0,HARD,7.0,,,False,94.619,Alpine,R
+GAS,31.0,0 days 00:01:34.721000,2.0,HARD,8.0,,,False,94.721,Alpine,R
+GAS,32.0,0 days 00:01:35.063000,2.0,HARD,9.0,,,False,95.063,Alpine,R
+GAS,33.0,0 days 00:01:34.963000,2.0,HARD,10.0,,,False,94.963,Alpine,R
+GAS,34.0,0 days 00:01:34.996000,2.0,HARD,11.0,,,False,94.996,Alpine,R
+GAS,35.0,0 days 00:01:35.558000,2.0,HARD,12.0,,,False,95.558,Alpine,R
+GAS,36.0,0 days 00:01:34.937000,2.0,HARD,13.0,,,False,94.937,Alpine,R
+GAS,37.0,0 days 00:01:34.861000,2.0,HARD,14.0,,,False,94.861,Alpine,R
+GAS,38.0,0 days 00:01:57.887000,2.0,HARD,15.0,,,False,117.887,Alpine,R
+GAS,39.0,0 days 00:01:34.522000,2.0,HARD,16.0,,,False,94.522,Alpine,R
+GAS,40.0,0 days 00:01:34.455000,2.0,HARD,17.0,,,False,94.455,Alpine,R
+GAS,41.0,0 days 00:01:34.312000,2.0,HARD,18.0,,,False,94.312,Alpine,R
+GAS,42.0,0 days 00:01:34.303000,2.0,HARD,19.0,,,False,94.303,Alpine,R
+GAS,43.0,0 days 00:01:34.387000,2.0,HARD,20.0,,,False,94.387,Alpine,R
+GAS,44.0,0 days 00:01:34.179000,2.0,HARD,21.0,,,False,94.179,Alpine,R
+GAS,45.0,0 days 00:01:34.510000,2.0,HARD,22.0,,,False,94.51,Alpine,R
+GAS,46.0,0 days 00:01:35.978000,2.0,HARD,23.0,,,False,95.978,Alpine,R
+GAS,47.0,0 days 00:01:56.905000,2.0,HARD,24.0,,,False,116.905,Alpine,R
+GAS,50.0,0 days 00:01:43.339000,3.0,SOFT,2.0,,,False,103.339,Alpine,R
+GAS,52.0,0 days 00:02:19.580000,3.0,SOFT,4.0,,,False,139.58,Alpine,R
+PER,1.0,0 days 00:01:46.587000,1.0,MEDIUM,1.0,,,False,106.587,Cadillac,R
+PER,2.0,0 days 00:01:37.781000,1.0,MEDIUM,2.0,,,False,97.781,Cadillac,R
+PER,3.0,0 days 00:01:36.934000,1.0,MEDIUM,3.0,,,False,96.934,Cadillac,R
+PER,4.0,0 days 00:01:37.232000,1.0,MEDIUM,4.0,,,False,97.232,Cadillac,R
+PER,5.0,0 days 00:01:37.229000,1.0,MEDIUM,5.0,,,False,97.229,Cadillac,R
+PER,6.0,0 days 00:01:36.940000,1.0,MEDIUM,6.0,,,False,96.94,Cadillac,R
+PER,7.0,0 days 00:01:37.311000,1.0,MEDIUM,7.0,,,False,97.311,Cadillac,R
+PER,8.0,0 days 00:01:37.540000,1.0,MEDIUM,8.0,,,False,97.54,Cadillac,R
+PER,9.0,0 days 00:01:37.662000,1.0,MEDIUM,9.0,,,False,97.662,Cadillac,R
+PER,10.0,0 days 00:01:37.773000,1.0,MEDIUM,10.0,,,False,97.773,Cadillac,R
+PER,11.0,0 days 00:01:37.545000,1.0,MEDIUM,11.0,,,False,97.545,Cadillac,R
+PER,12.0,0 days 00:01:37.825000,1.0,MEDIUM,12.0,,,False,97.825,Cadillac,R
+PER,13.0,0 days 00:01:37.294000,1.0,MEDIUM,13.0,,,False,97.294,Cadillac,R
+PER,14.0,0 days 00:01:37.156000,1.0,MEDIUM,14.0,,,False,97.156,Cadillac,R
+PER,15.0,0 days 00:01:36.975000,1.0,MEDIUM,15.0,,,False,96.975,Cadillac,R
+PER,16.0,0 days 00:01:37.265000,1.0,MEDIUM,16.0,,,False,97.265,Cadillac,R
+PER,17.0,0 days 00:01:36.947000,1.0,MEDIUM,17.0,,,False,96.947,Cadillac,R
+PER,18.0,0 days 00:01:37.577000,1.0,MEDIUM,18.0,,,False,97.577,Cadillac,R
+PER,19.0,0 days 00:01:37.094000,1.0,MEDIUM,19.0,,,False,97.094,Cadillac,R
+PER,20.0,0 days 00:01:36.721000,1.0,MEDIUM,20.0,,,False,96.721,Cadillac,R
+PER,23.0,0 days 00:01:37.496000,2.0,HARD,2.0,,,False,97.496,Cadillac,R
+PER,24.0,0 days 00:01:37.186000,2.0,HARD,3.0,,,False,97.186,Cadillac,R
+PER,25.0,0 days 00:01:35.826000,2.0,HARD,4.0,,,False,95.826,Cadillac,R
+PER,26.0,0 days 00:01:35.661000,2.0,HARD,5.0,,,False,95.661,Cadillac,R
+PER,27.0,0 days 00:01:36.824000,2.0,HARD,6.0,,,False,96.824,Cadillac,R
+PER,28.0,0 days 00:01:36.534000,2.0,HARD,7.0,,,False,96.534,Cadillac,R
+PER,29.0,0 days 00:01:37.003000,2.0,HARD,8.0,,,False,97.003,Cadillac,R
+PER,30.0,0 days 00:01:36.389000,2.0,HARD,9.0,,,False,96.389,Cadillac,R
+PER,31.0,0 days 00:01:36.666000,2.0,HARD,10.0,,,False,96.666,Cadillac,R
+PER,32.0,0 days 00:01:36.292000,2.0,HARD,11.0,,,False,96.292,Cadillac,R
+PER,33.0,0 days 00:01:36.403000,2.0,HARD,12.0,,,False,96.403,Cadillac,R
+PER,34.0,0 days 00:01:38.576000,2.0,HARD,13.0,,,False,98.576,Cadillac,R
+PER,35.0,0 days 00:01:36.497000,2.0,HARD,14.0,,,False,96.497,Cadillac,R
+PER,36.0,0 days 00:01:36.457000,2.0,HARD,15.0,,,False,96.457,Cadillac,R
+PER,37.0,0 days 00:01:43.490000,2.0,HARD,16.0,,,False,103.49,Cadillac,R
+PER,38.0,0 days 00:01:50.614000,2.0,HARD,17.0,,,False,110.614,Cadillac,R
+PER,39.0,0 days 00:01:36.798000,2.0,HARD,18.0,,,False,96.798,Cadillac,R
+PER,40.0,0 days 00:01:37.296000,2.0,HARD,19.0,,,False,97.296,Cadillac,R
+PER,41.0,0 days 00:01:35.713000,2.0,HARD,20.0,,,False,95.713,Cadillac,R
+PER,42.0,0 days 00:01:38.281000,2.0,HARD,21.0,,,False,98.281,Cadillac,R
+PER,43.0,0 days 00:01:35.557000,2.0,HARD,22.0,,,False,95.557,Cadillac,R
+PER,44.0,0 days 00:01:35.520000,2.0,HARD,23.0,,,False,95.52,Cadillac,R
+PER,45.0,0 days 00:01:36.872000,2.0,HARD,24.0,,,False,96.872,Cadillac,R
+PER,48.0,0 days 00:02:00.247000,3.0,SOFT,2.0,,,False,120.247,Cadillac,R
+PER,49.0,0 days 00:02:16.502000,3.0,SOFT,3.0,,,False,136.502,Cadillac,R
+PER,50.0,0 days 00:01:48.807000,3.0,SOFT,4.0,,,False,108.807,Cadillac,R
+PER,51.0,0 days 00:01:38.756000,3.0,SOFT,5.0,,,False,98.756,Cadillac,R
+PER,52.0,0 days 00:01:45.229000,3.0,SOFT,6.0,,,False,105.229,Cadillac,R
+ANT,1.0,0 days 00:01:37.447000,1.0,MEDIUM,1.0,,,False,97.447,Mercedes,R
+ANT,2.0,0 days 00:01:34.414000,1.0,MEDIUM,2.0,,,False,94.414,Mercedes,R
+ANT,3.0,0 days 00:01:34.050000,1.0,MEDIUM,3.0,,,False,94.05,Mercedes,R
+ANT,4.0,0 days 00:01:34.373000,1.0,MEDIUM,4.0,,,False,94.373,Mercedes,R
+ANT,5.0,0 days 00:01:34.751000,1.0,MEDIUM,5.0,,,False,94.751,Mercedes,R
+ANT,6.0,0 days 00:01:34.464000,1.0,MEDIUM,6.0,,,False,94.464,Mercedes,R
+ANT,7.0,0 days 00:01:34.477000,1.0,MEDIUM,7.0,,,False,94.477,Mercedes,R
+ANT,8.0,0 days 00:01:34.740000,1.0,MEDIUM,8.0,,,False,94.74,Mercedes,R
+ANT,9.0,0 days 00:01:34.965000,1.0,MEDIUM,9.0,,,False,94.965,Mercedes,R
+ANT,10.0,0 days 00:01:35.017000,1.0,MEDIUM,10.0,,,False,95.017,Mercedes,R
+ANT,11.0,0 days 00:01:34.276000,1.0,MEDIUM,11.0,,,False,94.276,Mercedes,R
+ANT,12.0,0 days 00:01:34.488000,1.0,MEDIUM,12.0,,,False,94.488,Mercedes,R
+ANT,13.0,0 days 00:01:34.592000,1.0,MEDIUM,13.0,,,False,94.592,Mercedes,R
+ANT,14.0,0 days 00:01:34.117000,1.0,MEDIUM,14.0,,,False,94.117,Mercedes,R
+ANT,15.0,0 days 00:01:33.910000,1.0,MEDIUM,15.0,,,False,93.91,Mercedes,R
+ANT,16.0,0 days 00:01:34.290000,1.0,MEDIUM,16.0,,,False,94.29,Mercedes,R
+ANT,17.0,0 days 00:01:34.544000,1.0,MEDIUM,17.0,,,False,94.544,Mercedes,R
+ANT,18.0,0 days 00:01:34.259000,1.0,MEDIUM,18.0,,,False,94.259,Mercedes,R
+ANT,19.0,0 days 00:01:34.268000,1.0,MEDIUM,19.0,,,False,94.268,Mercedes,R
+ANT,20.0,0 days 00:01:34.066000,1.0,MEDIUM,20.0,,,False,94.066,Mercedes,R
+ANT,21.0,0 days 00:01:34.078000,1.0,MEDIUM,21.0,,,False,94.078,Mercedes,R
+ANT,22.0,0 days 00:01:44.368000,1.0,MEDIUM,22.0,,,False,104.368,Mercedes,R
+ANT,23.0,0 days 00:01:33.914000,1.0,MEDIUM,23.0,,,False,93.914,Mercedes,R
+ANT,24.0,0 days 00:01:33.955000,1.0,MEDIUM,24.0,,,False,93.955,Mercedes,R
+ANT,25.0,0 days 00:01:34.001000,1.0,MEDIUM,25.0,,,False,94.001,Mercedes,R
+ANT,26.0,0 days 00:01:33.951000,1.0,MEDIUM,26.0,,,False,93.951,Mercedes,R
+ANT,27.0,0 days 00:01:33.686000,1.0,MEDIUM,27.0,,,False,93.686,Mercedes,R
+ANT,28.0,0 days 00:01:33.520000,1.0,MEDIUM,28.0,,,False,93.52,Mercedes,R
+ANT,29.0,0 days 00:01:33.467000,1.0,MEDIUM,29.0,,,False,93.467,Mercedes,R
+ANT,30.0,0 days 00:01:33.720000,1.0,MEDIUM,30.0,,,False,93.72,Mercedes,R
+ANT,31.0,0 days 00:01:33.772000,1.0,MEDIUM,31.0,,,False,93.772,Mercedes,R
+ANT,32.0,0 days 00:01:33.451000,1.0,MEDIUM,32.0,,,False,93.451,Mercedes,R
+ANT,33.0,0 days 00:01:33.601000,1.0,MEDIUM,33.0,,,False,93.601,Mercedes,R
+ANT,34.0,0 days 00:01:33.725000,1.0,MEDIUM,34.0,,,False,93.725,Mercedes,R
+ANT,37.0,0 days 00:01:31.777000,2.0,HARD,2.0,,,False,91.777,Mercedes,R
+ANT,38.0,0 days 00:01:32.149000,2.0,HARD,3.0,,,False,92.149,Mercedes,R
+ANT,39.0,0 days 00:01:57.371000,2.0,HARD,4.0,,,False,117.371,Mercedes,R
+ANT,40.0,0 days 00:01:31.904000,2.0,HARD,5.0,,,False,91.904,Mercedes,R
+ANT,45.0,0 days 00:01:33.812000,4.0,MEDIUM,10.0,,,False,93.812,Mercedes,R
+ANT,46.0,0 days 00:01:33.503000,4.0,MEDIUM,11.0,,,False,93.503,Mercedes,R
+ANT,47.0,0 days 00:01:52.822000,4.0,MEDIUM,12.0,,,False,112.822,Mercedes,R
+ANT,48.0,0 days 00:02:05.074000,4.0,MEDIUM,13.0,,,False,125.074,Mercedes,R
+ANT,49.0,0 days 00:01:42.439000,4.0,MEDIUM,14.0,,,False,102.439,Mercedes,R
+ANT,50.0,0 days 00:02:12.263000,4.0,MEDIUM,15.0,,,False,132.263,Mercedes,R
+ANT,52.0,0 days 00:02:20.268000,4.0,MEDIUM,17.0,,,False,140.268,Mercedes,R
+ALO,2.0,0 days 00:01:40.031000,1.0,MEDIUM,2.0,,,False,100.031,Aston Martin,R
+ALO,3.0,0 days 00:01:38.632000,1.0,MEDIUM,3.0,,,False,98.632,Aston Martin,R
+ALO,4.0,0 days 00:01:38.775000,1.0,MEDIUM,4.0,,,False,98.775,Aston Martin,R
+ALO,5.0,0 days 00:01:38.933000,1.0,MEDIUM,5.0,,,False,98.933,Aston Martin,R
+ALO,6.0,0 days 00:01:38.790000,1.0,MEDIUM,6.0,,,False,98.79,Aston Martin,R
+ALO,7.0,0 days 00:01:38.384000,1.0,MEDIUM,7.0,,,False,98.384,Aston Martin,R
+ALO,8.0,0 days 00:01:38.792000,1.0,MEDIUM,8.0,,,False,98.792,Aston Martin,R
+ALO,9.0,0 days 00:01:39.472000,1.0,MEDIUM,9.0,,,False,99.472,Aston Martin,R
+ALO,10.0,0 days 00:01:39.093000,1.0,MEDIUM,10.0,,,False,99.093,Aston Martin,R
+ALO,11.0,0 days 00:01:39.003000,1.0,MEDIUM,11.0,,,False,99.003,Aston Martin,R
+ALO,12.0,0 days 00:01:39.136000,1.0,MEDIUM,12.0,,,False,99.136,Aston Martin,R
+ALO,13.0,0 days 00:01:38.877000,1.0,MEDIUM,13.0,,,False,98.877,Aston Martin,R
+ALO,14.0,0 days 00:01:39.086000,1.0,MEDIUM,14.0,,,False,99.086,Aston Martin,R
+ALO,15.0,0 days 00:01:39.451000,1.0,MEDIUM,15.0,,,False,99.451,Aston Martin,R
+ALO,16.0,0 days 00:01:39.210000,1.0,MEDIUM,16.0,,,False,99.21,Aston Martin,R
+ALO,18.0,0 days 00:01:39.310000,1.0,MEDIUM,18.0,,,False,99.31,Aston Martin,R
+ALO,19.0,0 days 00:01:39.415000,1.0,MEDIUM,19.0,,,False,99.415,Aston Martin,R
+ALO,22.0,0 days 00:01:37.414000,2.0,HARD,2.0,,,False,97.414,Aston Martin,R
+ALO,23.0,0 days 00:01:37.404000,2.0,HARD,3.0,,,False,97.404,Aston Martin,R
+ALO,24.0,0 days 00:01:39.922000,2.0,HARD,4.0,,,False,99.922,Aston Martin,R
+ALO,25.0,0 days 00:01:38.695000,2.0,HARD,5.0,,,False,98.695,Aston Martin,R
+ALO,26.0,0 days 00:01:37.375000,2.0,HARD,6.0,,,False,97.375,Aston Martin,R
+ALO,27.0,0 days 00:01:37.736000,2.0,HARD,7.0,,,False,97.736,Aston Martin,R
+ALO,28.0,0 days 00:01:38.043000,2.0,HARD,8.0,,,False,98.043,Aston Martin,R
+ALO,29.0,0 days 00:01:37.534000,2.0,HARD,9.0,,,False,97.534,Aston Martin,R
+ALO,30.0,0 days 00:01:37.544000,2.0,HARD,10.0,,,False,97.544,Aston Martin,R
+ALO,31.0,0 days 00:01:40.146000,2.0,HARD,11.0,,,False,100.146,Aston Martin,R
+ALO,32.0,0 days 00:01:37.845000,2.0,HARD,12.0,,,False,97.845,Aston Martin,R
+ALO,33.0,0 days 00:01:37.520000,2.0,HARD,13.0,,,False,97.52,Aston Martin,R
+ALO,34.0,0 days 00:01:37.891000,2.0,HARD,14.0,,,False,97.891,Aston Martin,R
+ALO,35.0,0 days 00:01:38.760000,2.0,HARD,15.0,,,False,98.76,Aston Martin,R
+ALO,36.0,0 days 00:01:39.164000,2.0,HARD,16.0,,,False,99.164,Aston Martin,R
+ALO,37.0,0 days 00:01:59.005000,2.0,HARD,17.0,,,False,119.005,Aston Martin,R
+ALO,38.0,0 days 00:01:37.330000,2.0,HARD,18.0,,,False,97.33,Aston Martin,R
+ALO,39.0,0 days 00:01:38.699000,2.0,HARD,19.0,,,False,98.699,Aston Martin,R
+ALO,40.0,0 days 00:01:37.543000,2.0,HARD,20.0,,,False,97.543,Aston Martin,R
+ALO,41.0,0 days 00:01:36.695000,2.0,HARD,21.0,,,False,96.695,Aston Martin,R
+ALO,42.0,0 days 00:01:37.102000,2.0,HARD,22.0,,,False,97.102,Aston Martin,R
+ALO,43.0,0 days 00:01:37.260000,2.0,HARD,23.0,,,False,97.26,Aston Martin,R
+ALO,44.0,0 days 00:01:39.391000,2.0,HARD,24.0,,,False,99.391,Aston Martin,R
+ALO,45.0,0 days 00:01:39.377000,2.0,HARD,25.0,,,False,99.377,Aston Martin,R
+ALO,49.0,0 days 00:01:42.668000,3.0,SOFT,3.0,,,False,102.668,Aston Martin,R
+ALO,50.0,0 days 00:01:35.827000,3.0,SOFT,4.0,,,False,95.827,Aston Martin,R
+ALO,51.0,0 days 00:01:57.679000,3.0,SOFT,5.0,,,False,117.679,Aston Martin,R
+LEC,1.0,0 days 00:01:36.275000,1.0,MEDIUM,1.0,,,False,96.275,Ferrari,R
+LEC,2.0,0 days 00:01:33.916000,1.0,MEDIUM,2.0,,,False,93.916,Ferrari,R
+LEC,3.0,0 days 00:01:33.995000,1.0,MEDIUM,3.0,,,False,93.995,Ferrari,R
+LEC,4.0,0 days 00:01:33.737000,1.0,MEDIUM,4.0,,,False,93.737,Ferrari,R
+LEC,5.0,0 days 00:01:34.320000,1.0,MEDIUM,5.0,,,False,94.32,Ferrari,R
+LEC,6.0,0 days 00:01:34.069000,1.0,MEDIUM,6.0,,,False,94.069,Ferrari,R
+LEC,7.0,0 days 00:01:34.660000,1.0,MEDIUM,7.0,,,False,94.66,Ferrari,R
+LEC,8.0,0 days 00:01:34.342000,1.0,MEDIUM,8.0,,,False,94.342,Ferrari,R
+LEC,9.0,0 days 00:01:34.452000,1.0,MEDIUM,9.0,,,False,94.452,Ferrari,R
+LEC,10.0,0 days 00:01:34.302000,1.0,MEDIUM,10.0,,,False,94.302,Ferrari,R
+LEC,11.0,0 days 00:01:34.614000,1.0,MEDIUM,11.0,,,False,94.614,Ferrari,R
+LEC,12.0,0 days 00:01:34.346000,1.0,MEDIUM,12.0,,,False,94.346,Ferrari,R
+LEC,13.0,0 days 00:01:34.460000,1.0,MEDIUM,13.0,,,False,94.46,Ferrari,R
+LEC,14.0,0 days 00:01:34.149000,1.0,MEDIUM,14.0,,,False,94.149,Ferrari,R
+LEC,15.0,0 days 00:01:33.964000,1.0,MEDIUM,15.0,,,False,93.964,Ferrari,R
+LEC,16.0,0 days 00:01:34.403000,1.0,MEDIUM,16.0,,,False,94.403,Ferrari,R
+LEC,17.0,0 days 00:01:34.238000,1.0,MEDIUM,17.0,,,False,94.238,Ferrari,R
+LEC,18.0,0 days 00:01:34.567000,1.0,MEDIUM,18.0,,,False,94.567,Ferrari,R
+LEC,19.0,0 days 00:01:34.660000,1.0,MEDIUM,19.0,,,False,94.66,Ferrari,R
+LEC,20.0,0 days 00:01:34.330000,1.0,MEDIUM,20.0,,,False,94.33,Ferrari,R
+LEC,21.0,0 days 00:01:34.291000,1.0,MEDIUM,21.0,,,False,94.291,Ferrari,R
+LEC,22.0,0 days 00:01:43.978000,1.0,MEDIUM,22.0,,,False,103.978,Ferrari,R
+LEC,23.0,0 days 00:01:34.457000,1.0,MEDIUM,23.0,,,False,94.457,Ferrari,R
+LEC,24.0,0 days 00:01:34.316000,1.0,MEDIUM,24.0,,,False,94.316,Ferrari,R
+LEC,27.0,0 days 00:01:32.951000,2.0,HARD,2.0,,,False,92.951,Ferrari,R
+LEC,28.0,0 days 00:01:33.427000,2.0,HARD,3.0,,,False,93.427,Ferrari,R
+LEC,29.0,0 days 00:01:33.007000,2.0,HARD,4.0,,,False,93.007,Ferrari,R
+LEC,30.0,0 days 00:01:33.260000,2.0,HARD,5.0,,,False,93.26,Ferrari,R
+LEC,31.0,0 days 00:01:33.347000,2.0,HARD,6.0,,,False,93.347,Ferrari,R
+LEC,32.0,0 days 00:01:33.072000,2.0,HARD,7.0,,,False,93.072,Ferrari,R
+LEC,33.0,0 days 00:01:33.392000,2.0,HARD,8.0,,,False,93.392,Ferrari,R
+LEC,34.0,0 days 00:01:33.247000,2.0,HARD,9.0,,,False,93.247,Ferrari,R
+LEC,35.0,0 days 00:01:33.335000,2.0,HARD,10.0,,,False,93.335,Ferrari,R
+LEC,36.0,0 days 00:01:33.448000,2.0,HARD,11.0,,,False,93.448,Ferrari,R
+LEC,37.0,0 days 00:01:33.449000,2.0,HARD,12.0,,,False,93.449,Ferrari,R
+LEC,38.0,0 days 00:01:33.309000,2.0,HARD,13.0,,,False,93.309,Ferrari,R
+LEC,39.0,0 days 00:01:56.733000,2.0,HARD,14.0,,,False,116.733,Ferrari,R
+LEC,40.0,0 days 00:01:33.101000,2.0,HARD,15.0,,,False,93.101,Ferrari,R
+LEC,41.0,0 days 00:01:32.893000,2.0,HARD,16.0,,,False,92.893,Ferrari,R
+LEC,42.0,0 days 00:01:33.422000,2.0,HARD,17.0,,,False,93.422,Ferrari,R
+LEC,43.0,0 days 00:01:32.871000,2.0,HARD,18.0,,,False,92.871,Ferrari,R
+LEC,44.0,0 days 00:01:33.090000,2.0,HARD,19.0,,,False,93.09,Ferrari,R
+LEC,45.0,0 days 00:01:32.890000,2.0,HARD,20.0,,,False,92.89,Ferrari,R
+LEC,46.0,0 days 00:01:33.385000,2.0,HARD,21.0,,,False,93.385,Ferrari,R
+LEC,47.0,0 days 00:01:33.275000,2.0,HARD,22.0,,,False,93.275,Ferrari,R
+LEC,52.0,0 days 00:02:23.771000,3.0,SOFT,7.0,,,False,143.771,Ferrari,R
+STR,1.0,0 days 00:01:48.010000,1.0,MEDIUM,1.0,,,False,108.01,Aston Martin,R
+STR,2.0,0 days 00:01:39.889000,1.0,MEDIUM,2.0,,,False,99.889,Aston Martin,R
+STR,3.0,0 days 00:01:38.764000,1.0,MEDIUM,3.0,,,False,98.764,Aston Martin,R
+STR,4.0,0 days 00:01:39.417000,1.0,MEDIUM,4.0,,,False,99.417,Aston Martin,R
+STR,5.0,0 days 00:01:38.909000,1.0,MEDIUM,5.0,,,False,98.909,Aston Martin,R
+STR,6.0,0 days 00:01:39.129000,1.0,MEDIUM,6.0,,,False,99.129,Aston Martin,R
+STR,7.0,0 days 00:01:38.907000,1.0,MEDIUM,7.0,,,False,98.907,Aston Martin,R
+STR,8.0,0 days 00:01:39.493000,1.0,MEDIUM,8.0,,,False,99.493,Aston Martin,R
+STR,11.0,0 days 00:01:39.195000,1.0,MEDIUM,11.0,,,False,99.195,Aston Martin,R
+STR,12.0,0 days 00:01:38.983000,1.0,MEDIUM,12.0,,,False,98.983,Aston Martin,R
+STR,13.0,0 days 00:01:39.005000,1.0,MEDIUM,13.0,,,False,99.005,Aston Martin,R
+STR,14.0,0 days 00:01:39.034000,1.0,MEDIUM,14.0,,,False,99.034,Aston Martin,R
+STR,15.0,0 days 00:01:39.617000,1.0,MEDIUM,15.0,,,False,99.617,Aston Martin,R
+STR,16.0,0 days 00:01:39.129000,1.0,MEDIUM,16.0,,,False,99.129,Aston Martin,R
+STR,17.0,0 days 00:01:39.335000,1.0,MEDIUM,17.0,,,False,99.335,Aston Martin,R
+STR,20.0,0 days 00:01:38.266000,2.0,HARD,2.0,,,False,98.266,Aston Martin,R
+STR,21.0,0 days 00:01:48.393000,2.0,HARD,3.0,,,False,108.393,Aston Martin,R
+STR,22.0,0 days 00:01:39.207000,2.0,HARD,4.0,,,False,99.207,Aston Martin,R
+STR,23.0,0 days 00:01:38.142000,2.0,HARD,5.0,,,False,98.142,Aston Martin,R
+STR,24.0,0 days 00:01:41.329000,2.0,HARD,6.0,,,False,101.329,Aston Martin,R
+STR,25.0,0 days 00:01:39.245000,2.0,HARD,7.0,,,False,99.245,Aston Martin,R
+STR,26.0,0 days 00:01:37.697000,2.0,HARD,8.0,,,False,97.697,Aston Martin,R
+STR,28.0,0 days 00:01:37.900000,2.0,HARD,10.0,,,False,97.9,Aston Martin,R
+STR,29.0,0 days 00:01:38.909000,2.0,HARD,11.0,,,False,98.909,Aston Martin,R
+STR,30.0,0 days 00:01:38.796000,2.0,HARD,12.0,,,False,98.796,Aston Martin,R
+STR,31.0,0 days 00:01:38.108000,2.0,HARD,13.0,,,False,98.108,Aston Martin,R
+STR,32.0,0 days 00:01:37.735000,2.0,HARD,14.0,,,False,97.735,Aston Martin,R
+STR,34.0,0 days 00:01:38.884000,2.0,HARD,16.0,,,False,98.884,Aston Martin,R
+STR,36.0,0 days 00:01:37.796000,2.0,HARD,18.0,,,False,97.796,Aston Martin,R
+STR,37.0,0 days 00:01:59.566000,2.0,HARD,19.0,,,False,119.566,Aston Martin,R
+STR,38.0,0 days 00:01:37.286000,2.0,HARD,20.0,,,False,97.286,Aston Martin,R
+STR,39.0,0 days 00:01:38.264000,2.0,HARD,21.0,,,False,98.264,Aston Martin,R
+STR,40.0,0 days 00:01:37.360000,2.0,HARD,22.0,,,False,97.36,Aston Martin,R
+STR,41.0,0 days 00:01:37.232000,2.0,HARD,23.0,,,False,97.232,Aston Martin,R
+STR,43.0,0 days 00:01:37.510000,2.0,HARD,25.0,,,False,97.51,Aston Martin,R
+STR,44.0,0 days 00:01:37.703000,2.0,HARD,26.0,,,False,97.703,Aston Martin,R
+STR,45.0,0 days 00:01:41.932000,2.0,HARD,27.0,,,False,101.932,Aston Martin,R
+STR,48.0,0 days 00:02:16.940000,3.0,SOFT,2.0,,,False,136.94,Aston Martin,R
+STR,49.0,0 days 00:01:50.413000,3.0,SOFT,3.0,,,False,110.413,Aston Martin,R
+STR,50.0,0 days 00:01:38.245000,3.0,SOFT,4.0,,,False,98.245,Aston Martin,R
+STR,51.0,0 days 00:01:45.831000,3.0,SOFT,5.0,,,False,105.831,Aston Martin,R
+ALB,3.0,0 days 00:01:35.816000,2.0,HARD,2.0,,,False,95.816,Williams,R
+ALB,4.0,0 days 00:01:36.460000,2.0,HARD,3.0,,,False,96.46,Williams,R
+ALB,5.0,0 days 00:01:36.299000,2.0,HARD,4.0,,,False,96.299,Williams,R
+ALB,6.0,0 days 00:01:38.070000,2.0,HARD,5.0,,,False,98.07,Williams,R
+ALB,7.0,0 days 00:01:45.128000,2.0,HARD,6.0,,,False,105.128,Williams,R
+ALB,8.0,0 days 00:01:37.882000,2.0,HARD,7.0,,,False,97.882,Williams,R
+ALB,9.0,0 days 00:01:37.185000,2.0,HARD,8.0,,,False,97.185,Williams,R
+ALB,10.0,0 days 00:01:37.124000,2.0,HARD,9.0,,,False,97.124,Williams,R
+ALB,11.0,0 days 00:01:37.148000,2.0,HARD,10.0,,,False,97.148,Williams,R
+ALB,12.0,0 days 00:01:40.539000,2.0,HARD,11.0,,,False,100.539,Williams,R
+ALB,13.0,0 days 00:01:39.328000,2.0,HARD,12.0,,,False,99.328,Williams,R
+ALB,16.0,0 days 00:01:36.453000,3.0,MEDIUM,9.0,,,False,96.453,Williams,R
+ALB,17.0,0 days 00:01:36.659000,3.0,MEDIUM,10.0,,,False,96.659,Williams,R
+ALB,18.0,0 days 00:01:36.373000,3.0,MEDIUM,11.0,,,False,96.373,Williams,R
+ALB,19.0,0 days 00:01:36.387000,3.0,MEDIUM,12.0,,,False,96.387,Williams,R
+ALB,20.0,0 days 00:01:49.164000,3.0,MEDIUM,13.0,,,False,109.164,Williams,R
+ALB,21.0,0 days 00:01:36.902000,3.0,MEDIUM,14.0,,,False,96.902,Williams,R
+ALB,22.0,0 days 00:01:36.850000,3.0,MEDIUM,15.0,,,False,96.85,Williams,R
+ALB,25.0,0 days 00:01:34.897000,4.0,SOFT,4.0,,,False,94.897,Williams,R
+ALB,26.0,0 days 00:01:35.090000,4.0,SOFT,5.0,,,False,95.09,Williams,R
+ALB,27.0,0 days 00:01:35.574000,4.0,SOFT,6.0,,,False,95.574,Williams,R
+ALB,28.0,0 days 00:01:35.493000,4.0,SOFT,7.0,,,False,95.493,Williams,R
+ALB,29.0,0 days 00:01:35.253000,4.0,SOFT,8.0,,,False,95.253,Williams,R
+ALB,30.0,0 days 00:01:37.374000,4.0,SOFT,9.0,,,False,97.374,Williams,R
+ALB,31.0,0 days 00:01:37.850000,4.0,SOFT,10.0,,,False,97.85,Williams,R
+ALB,32.0,0 days 00:01:35.828000,4.0,SOFT,11.0,,,False,95.828,Williams,R
+ALB,33.0,0 days 00:01:35.737000,4.0,SOFT,12.0,,,False,95.737,Williams,R
+ALB,34.0,0 days 00:01:35.537000,4.0,SOFT,13.0,,,False,95.537,Williams,R
+ALB,37.0,0 days 00:01:38.129000,5.0,SOFT,5.0,,,False,98.129,Williams,R
+ALB,38.0,0 days 00:01:34.169000,5.0,SOFT,6.0,,,False,94.169,Williams,R
+ALB,39.0,0 days 00:01:34.562000,5.0,SOFT,7.0,,,False,94.562,Williams,R
+ALB,42.0,0 days 00:01:33.867000,6.0,SOFT,5.0,,,False,93.867,Williams,R
+HUL,1.0,0 days 00:01:45.779000,1.0,MEDIUM,1.0,,,False,105.779,Audi,R
+HUL,2.0,0 days 00:01:44.639000,1.0,MEDIUM,2.0,,,False,104.639,Audi,R
+HUL,3.0,0 days 00:01:36.803000,1.0,MEDIUM,3.0,,,False,96.803,Audi,R
+HUL,4.0,0 days 00:01:36.654000,1.0,MEDIUM,4.0,,,False,96.654,Audi,R
+HUL,5.0,0 days 00:01:36.676000,1.0,MEDIUM,5.0,,,False,96.676,Audi,R
+HUL,6.0,0 days 00:01:36.766000,1.0,MEDIUM,6.0,,,False,96.766,Audi,R
+HUL,7.0,0 days 00:01:36.294000,1.0,MEDIUM,7.0,,,False,96.294,Audi,R
+HUL,8.0,0 days 00:01:37.217000,1.0,MEDIUM,8.0,,,False,97.217,Audi,R
+HUL,9.0,0 days 00:01:36.884000,1.0,MEDIUM,9.0,,,False,96.884,Audi,R
+HUL,11.0,0 days 00:01:36.774000,1.0,MEDIUM,11.0,,,False,96.774,Audi,R
+HUL,12.0,0 days 00:01:36.055000,1.0,MEDIUM,12.0,,,False,96.055,Audi,R
+HUL,13.0,0 days 00:01:36.758000,1.0,MEDIUM,13.0,,,False,96.758,Audi,R
+HUL,14.0,0 days 00:01:36.095000,1.0,MEDIUM,14.0,,,False,96.095,Audi,R
+HUL,15.0,0 days 00:01:35.853000,1.0,MEDIUM,15.0,,,False,95.853,Audi,R
+HUL,16.0,0 days 00:01:35.962000,1.0,MEDIUM,16.0,,,False,95.962,Audi,R
+HUL,19.0,0 days 00:01:35.979000,2.0,HARD,2.0,,,False,95.979,Audi,R
+HUL,20.0,0 days 00:01:35.386000,2.0,HARD,3.0,,,False,95.386,Audi,R
+HUL,21.0,0 days 00:01:45.144000,2.0,HARD,4.0,,,False,105.144,Audi,R
+HUL,22.0,0 days 00:01:35.115000,2.0,HARD,5.0,,,False,95.115,Audi,R
+HUL,23.0,0 days 00:01:35.077000,2.0,HARD,6.0,,,False,95.077,Audi,R
+HUL,24.0,0 days 00:01:36.020000,2.0,HARD,7.0,,,False,96.02,Audi,R
+HUL,25.0,0 days 00:01:35.040000,2.0,HARD,8.0,,,False,95.04,Audi,R
+HUL,26.0,0 days 00:01:35.073000,2.0,HARD,9.0,,,False,95.073,Audi,R
+HUL,27.0,0 days 00:01:35.019000,2.0,HARD,10.0,,,False,95.019,Audi,R
+HUL,28.0,0 days 00:01:34.584000,2.0,HARD,11.0,,,False,94.584,Audi,R
+HUL,29.0,0 days 00:01:34.554000,2.0,HARD,12.0,,,False,94.554,Audi,R
+HUL,30.0,0 days 00:01:34.758000,2.0,HARD,13.0,,,False,94.758,Audi,R
+HUL,31.0,0 days 00:01:34.783000,2.0,HARD,14.0,,,False,94.783,Audi,R
+HUL,32.0,0 days 00:01:35.080000,2.0,HARD,15.0,,,False,95.08,Audi,R
+HUL,33.0,0 days 00:01:34.947000,2.0,HARD,16.0,,,False,94.947,Audi,R
+HUL,36.0,0 days 00:01:33.433000,3.0,SOFT,2.0,,,False,93.433,Audi,R
+VER,1.0,0 days 00:01:39.300000,1.0,MEDIUM,1.0,,,False,99.3,Red Bull Racing,R
+VER,2.0,0 days 00:01:34.919000,1.0,MEDIUM,2.0,,,False,94.919,Red Bull Racing,R
+VER,3.0,0 days 00:01:35.127000,1.0,MEDIUM,3.0,,,False,95.127,Red Bull Racing,R
+VER,4.0,0 days 00:01:34.726000,1.0,MEDIUM,4.0,,,False,94.726,Red Bull Racing,R
+VER,5.0,0 days 00:01:34.801000,1.0,MEDIUM,5.0,,,False,94.801,Red Bull Racing,R
+VER,6.0,0 days 00:01:34.588000,1.0,MEDIUM,6.0,,,False,94.588,Red Bull Racing,R
+VER,7.0,0 days 00:01:34.514000,1.0,MEDIUM,7.0,,,False,94.514,Red Bull Racing,R
+VER,8.0,0 days 00:01:34.675000,1.0,MEDIUM,8.0,,,False,94.675,Red Bull Racing,R
+VER,9.0,0 days 00:01:34.948000,1.0,MEDIUM,9.0,,,False,94.948,Red Bull Racing,R
+VER,10.0,0 days 00:01:35.103000,1.0,MEDIUM,10.0,,,False,95.103,Red Bull Racing,R
+VER,11.0,0 days 00:01:34.835000,1.0,MEDIUM,11.0,,,False,94.835,Red Bull Racing,R
+VER,12.0,0 days 00:01:34.909000,1.0,MEDIUM,12.0,,,False,94.909,Red Bull Racing,R
+VER,13.0,0 days 00:01:34.979000,1.0,MEDIUM,13.0,,,False,94.979,Red Bull Racing,R
+VER,14.0,0 days 00:01:34.550000,1.0,MEDIUM,14.0,,,False,94.55,Red Bull Racing,R
+VER,15.0,0 days 00:01:34.570000,1.0,MEDIUM,15.0,,,False,94.57,Red Bull Racing,R
+VER,16.0,0 days 00:01:34.758000,1.0,MEDIUM,16.0,,,False,94.758,Red Bull Racing,R
+VER,19.0,0 days 00:01:33.562000,2.0,HARD,2.0,,,False,93.562,Red Bull Racing,R
+VER,20.0,0 days 00:01:33.619000,2.0,HARD,3.0,,,False,93.619,Red Bull Racing,R
+VER,21.0,0 days 00:01:34.135000,2.0,HARD,4.0,,,False,94.135,Red Bull Racing,R
+VER,22.0,0 days 00:01:44.865000,2.0,HARD,5.0,,,False,104.865,Red Bull Racing,R
+VER,23.0,0 days 00:01:34.258000,2.0,HARD,6.0,,,False,94.258,Red Bull Racing,R
+VER,24.0,0 days 00:01:34.135000,2.0,HARD,7.0,,,False,94.135,Red Bull Racing,R
+VER,25.0,0 days 00:01:33.964000,2.0,HARD,8.0,,,False,93.964,Red Bull Racing,R
+VER,26.0,0 days 00:01:34.028000,2.0,HARD,9.0,,,False,94.028,Red Bull Racing,R
+VER,27.0,0 days 00:01:34.143000,2.0,HARD,10.0,,,False,94.143,Red Bull Racing,R
+VER,28.0,0 days 00:01:33.823000,2.0,HARD,11.0,,,False,93.823,Red Bull Racing,R
+VER,29.0,0 days 00:01:34.050000,2.0,HARD,12.0,,,False,94.05,Red Bull Racing,R
+VER,30.0,0 days 00:01:33.973000,2.0,HARD,13.0,,,False,93.973,Red Bull Racing,R
+VER,31.0,0 days 00:01:33.958000,2.0,HARD,14.0,,,False,93.958,Red Bull Racing,R
+VER,32.0,0 days 00:01:34.209000,2.0,HARD,15.0,,,False,94.209,Red Bull Racing,R
+VER,33.0,0 days 00:01:34.313000,2.0,HARD,16.0,,,False,94.313,Red Bull Racing,R
+VER,35.0,0 days 00:01:33.739000,2.0,HARD,18.0,,,False,93.739,Red Bull Racing,R
+VER,36.0,0 days 00:01:33.951000,2.0,HARD,19.0,,,False,93.951,Red Bull Racing,R
+VER,37.0,0 days 00:01:34.272000,2.0,HARD,20.0,,,False,94.272,Red Bull Racing,R
+VER,40.0,0 days 00:01:32.101000,3.0,MEDIUM,2.0,,,False,92.101,Red Bull Racing,R
+VER,41.0,0 days 00:01:32.935000,3.0,MEDIUM,3.0,,,False,92.935,Red Bull Racing,R
+VER,42.0,0 days 00:01:32.544000,3.0,MEDIUM,4.0,,,False,92.544,Red Bull Racing,R
+VER,43.0,0 days 00:01:32.621000,3.0,MEDIUM,5.0,,,False,92.621,Red Bull Racing,R
+VER,44.0,0 days 00:01:32.390000,3.0,MEDIUM,6.0,,,False,92.39,Red Bull Racing,R
+VER,45.0,0 days 00:01:32.873000,3.0,MEDIUM,7.0,,,False,92.873,Red Bull Racing,R
+VER,46.0,0 days 00:01:32.907000,3.0,MEDIUM,8.0,,,False,92.907,Red Bull Racing,R
+LAW,1.0,0 days 00:01:41.280000,1.0,MEDIUM,1.0,,,False,101.28,Racing Bulls,R
+LAW,2.0,0 days 00:01:36.083000,1.0,MEDIUM,2.0,,,False,96.083,Racing Bulls,R
+LAW,3.0,0 days 00:01:36.255000,1.0,MEDIUM,3.0,,,False,96.255,Racing Bulls,R
+LAW,4.0,0 days 00:01:35.707000,1.0,MEDIUM,4.0,,,False,95.707,Racing Bulls,R
+LAW,5.0,0 days 00:01:35.639000,1.0,MEDIUM,5.0,,,False,95.639,Racing Bulls,R
+LAW,6.0,0 days 00:01:35.737000,1.0,MEDIUM,6.0,,,False,95.737,Racing Bulls,R
+LAW,7.0,0 days 00:01:36.097000,1.0,MEDIUM,7.0,,,False,96.097,Racing Bulls,R
+LAW,8.0,0 days 00:01:35.971000,1.0,MEDIUM,8.0,,,False,95.971,Racing Bulls,R
+LAW,9.0,0 days 00:01:36.326000,1.0,MEDIUM,9.0,,,False,96.326,Racing Bulls,R
+LAW,10.0,0 days 00:01:36.255000,1.0,MEDIUM,10.0,,,False,96.255,Racing Bulls,R
+LAW,11.0,0 days 00:01:36.158000,1.0,MEDIUM,11.0,,,False,96.158,Racing Bulls,R
+LAW,12.0,0 days 00:01:36.401000,1.0,MEDIUM,12.0,,,False,96.401,Racing Bulls,R
+LAW,13.0,0 days 00:01:35.831000,1.0,MEDIUM,13.0,,,False,95.831,Racing Bulls,R
+LAW,14.0,0 days 00:01:35.903000,1.0,MEDIUM,14.0,,,False,95.903,Racing Bulls,R
+LAW,15.0,0 days 00:01:35.660000,1.0,MEDIUM,15.0,,,False,95.66,Racing Bulls,R
+LAW,16.0,0 days 00:01:35.721000,1.0,MEDIUM,16.0,,,False,95.721,Racing Bulls,R
+LAW,17.0,0 days 00:01:35.603000,1.0,MEDIUM,17.0,,,False,95.603,Racing Bulls,R
+LAW,18.0,0 days 00:01:35.810000,1.0,MEDIUM,18.0,,,False,95.81,Racing Bulls,R
+LAW,19.0,0 days 00:01:35.688000,1.0,MEDIUM,19.0,,,False,95.688,Racing Bulls,R
+LAW,20.0,0 days 00:01:35.635000,1.0,MEDIUM,20.0,,,False,95.635,Racing Bulls,R
+LAW,21.0,0 days 00:01:35.607000,1.0,MEDIUM,21.0,,,False,95.607,Racing Bulls,R
+LAW,22.0,0 days 00:01:45.658000,1.0,MEDIUM,22.0,,,False,105.658,Racing Bulls,R
+LAW,23.0,0 days 00:01:36.051000,1.0,MEDIUM,23.0,,,False,96.051,Racing Bulls,R
+LAW,24.0,0 days 00:01:35.788000,1.0,MEDIUM,24.0,,,False,95.788,Racing Bulls,R
+LAW,25.0,0 days 00:01:36.438000,1.0,MEDIUM,25.0,,,False,96.438,Racing Bulls,R
+LAW,26.0,0 days 00:01:35.447000,1.0,MEDIUM,26.0,,,False,95.447,Racing Bulls,R
+LAW,27.0,0 days 00:01:35.183000,1.0,MEDIUM,27.0,,,False,95.183,Racing Bulls,R
+LAW,30.0,0 days 00:01:34.445000,2.0,HARD,2.0,,,False,94.445,Racing Bulls,R
+LAW,31.0,0 days 00:01:34.099000,2.0,HARD,3.0,,,False,94.099,Racing Bulls,R
+LAW,32.0,0 days 00:01:33.938000,2.0,HARD,4.0,,,False,93.938,Racing Bulls,R
+LAW,33.0,0 days 00:01:33.857000,2.0,HARD,5.0,,,False,93.857,Racing Bulls,R
+LAW,34.0,0 days 00:01:33.867000,2.0,HARD,6.0,,,False,93.867,Racing Bulls,R
+LAW,35.0,0 days 00:01:34.178000,2.0,HARD,7.0,,,False,94.178,Racing Bulls,R
+LAW,36.0,0 days 00:01:34.238000,2.0,HARD,8.0,,,False,94.238,Racing Bulls,R
+LAW,37.0,0 days 00:01:33.943000,2.0,HARD,9.0,,,False,93.943,Racing Bulls,R
+LAW,38.0,0 days 00:01:51.890000,2.0,HARD,10.0,,,False,111.89,Racing Bulls,R
+LAW,39.0,0 days 00:01:38.314000,2.0,HARD,11.0,,,False,98.314,Racing Bulls,R
+LAW,40.0,0 days 00:01:33.912000,2.0,HARD,12.0,,,False,93.912,Racing Bulls,R
+LAW,41.0,0 days 00:01:34.246000,2.0,HARD,13.0,,,False,94.246,Racing Bulls,R
+LAW,42.0,0 days 00:01:33.804000,2.0,HARD,14.0,,,False,93.804,Racing Bulls,R
+LAW,43.0,0 days 00:01:34.026000,2.0,HARD,15.0,,,False,94.026,Racing Bulls,R
+LAW,44.0,0 days 00:01:33.705000,2.0,HARD,16.0,,,False,93.705,Racing Bulls,R
+LAW,45.0,0 days 00:01:33.648000,2.0,HARD,17.0,,,False,93.648,Racing Bulls,R
+LAW,46.0,0 days 00:01:33.918000,2.0,HARD,18.0,,,False,93.918,Racing Bulls,R
+LAW,49.0,0 days 00:01:52.541000,3.0,SOFT,5.0,,,False,112.541,Racing Bulls,R
+LAW,50.0,0 days 00:02:15.984000,3.0,SOFT,6.0,,,False,135.984,Racing Bulls,R
+LAW,52.0,0 days 00:02:21.870000,3.0,SOFT,8.0,,,False,141.87,Racing Bulls,R
+OCO,1.0,0 days 00:01:44.681000,1.0,MEDIUM,1.0,,,False,104.681,Haas F1 Team,R
+OCO,2.0,0 days 00:01:37.203000,1.0,MEDIUM,2.0,,,False,97.203,Haas F1 Team,R
+OCO,3.0,0 days 00:01:37.122000,1.0,MEDIUM,3.0,,,False,97.122,Haas F1 Team,R
+OCO,4.0,0 days 00:01:36.797000,1.0,MEDIUM,4.0,,,False,96.797,Haas F1 Team,R
+OCO,5.0,0 days 00:01:37.673000,1.0,MEDIUM,5.0,,,False,97.673,Haas F1 Team,R
+OCO,6.0,0 days 00:01:37.297000,1.0,MEDIUM,6.0,,,False,97.297,Haas F1 Team,R
+OCO,7.0,0 days 00:01:36.697000,1.0,MEDIUM,7.0,,,False,96.697,Haas F1 Team,R
+OCO,8.0,0 days 00:01:37.005000,1.0,MEDIUM,8.0,,,False,97.005,Haas F1 Team,R
+OCO,9.0,0 days 00:01:37.375000,1.0,MEDIUM,9.0,,,False,97.375,Haas F1 Team,R
+OCO,10.0,0 days 00:01:37.684000,1.0,MEDIUM,10.0,,,False,97.684,Haas F1 Team,R
+OCO,11.0,0 days 00:01:37.088000,1.0,MEDIUM,11.0,,,False,97.088,Haas F1 Team,R
+OCO,12.0,0 days 00:01:37.021000,1.0,MEDIUM,12.0,,,False,97.021,Haas F1 Team,R
+OCO,13.0,0 days 00:01:36.689000,1.0,MEDIUM,13.0,,,False,96.689,Haas F1 Team,R
+OCO,14.0,0 days 00:01:36.866000,1.0,MEDIUM,14.0,,,False,96.866,Haas F1 Team,R
+OCO,15.0,0 days 00:01:36.670000,1.0,MEDIUM,15.0,,,False,96.67,Haas F1 Team,R
+OCO,16.0,0 days 00:01:37.073000,1.0,MEDIUM,16.0,,,False,97.073,Haas F1 Team,R
+OCO,17.0,0 days 00:01:37.263000,1.0,MEDIUM,17.0,,,False,97.263,Haas F1 Team,R
+OCO,18.0,0 days 00:01:36.953000,1.0,MEDIUM,18.0,,,False,96.953,Haas F1 Team,R
+OCO,19.0,0 days 00:01:36.765000,1.0,MEDIUM,19.0,,,False,96.765,Haas F1 Team,R
+OCO,20.0,0 days 00:01:36.514000,1.0,MEDIUM,20.0,,,False,96.514,Haas F1 Team,R
+OCO,23.0,0 days 00:01:36.507000,2.0,HARD,2.0,,,False,96.507,Haas F1 Team,R
+OCO,24.0,0 days 00:01:35.533000,2.0,HARD,3.0,,,False,95.533,Haas F1 Team,R
+OCO,25.0,0 days 00:01:35.738000,2.0,HARD,4.0,,,False,95.738,Haas F1 Team,R
+OCO,26.0,0 days 00:01:35.711000,2.0,HARD,5.0,,,False,95.711,Haas F1 Team,R
+OCO,27.0,0 days 00:01:35.844000,2.0,HARD,6.0,,,False,95.844,Haas F1 Team,R
+OCO,28.0,0 days 00:01:35.946000,2.0,HARD,7.0,,,False,95.946,Haas F1 Team,R
+OCO,29.0,0 days 00:01:35.893000,2.0,HARD,8.0,,,False,95.893,Haas F1 Team,R
+OCO,30.0,0 days 00:01:37.178000,2.0,HARD,9.0,,,False,97.178,Haas F1 Team,R
+OCO,31.0,0 days 00:01:35.360000,2.0,HARD,10.0,,,False,95.36,Haas F1 Team,R
+OCO,32.0,0 days 00:01:35.614000,2.0,HARD,11.0,,,False,95.614,Haas F1 Team,R
+OCO,33.0,0 days 00:01:35.410000,2.0,HARD,12.0,,,False,95.41,Haas F1 Team,R
+OCO,34.0,0 days 00:01:36.252000,2.0,HARD,13.0,,,False,96.252,Haas F1 Team,R
+OCO,35.0,0 days 00:01:35.455000,2.0,HARD,14.0,,,False,95.455,Haas F1 Team,R
+OCO,36.0,0 days 00:01:35.142000,2.0,HARD,15.0,,,False,95.142,Haas F1 Team,R
+OCO,37.0,0 days 00:01:40.710000,2.0,HARD,16.0,,,False,100.71,Haas F1 Team,R
+OCO,38.0,0 days 00:01:53.760000,2.0,HARD,17.0,,,False,113.76,Haas F1 Team,R
+OCO,39.0,0 days 00:01:35.393000,2.0,HARD,18.0,,,False,95.393,Haas F1 Team,R
+OCO,40.0,0 days 00:01:35.486000,2.0,HARD,19.0,,,False,95.486,Haas F1 Team,R
+OCO,41.0,0 days 00:01:35.127000,2.0,HARD,20.0,,,False,95.127,Haas F1 Team,R
+OCO,42.0,0 days 00:01:35.893000,2.0,HARD,21.0,,,False,95.893,Haas F1 Team,R
+OCO,43.0,0 days 00:01:34.792000,2.0,HARD,22.0,,,False,94.792,Haas F1 Team,R
+OCO,44.0,0 days 00:01:35.925000,2.0,HARD,23.0,,,False,95.925,Haas F1 Team,R
+OCO,45.0,0 days 00:01:34.896000,2.0,HARD,24.0,,,False,94.896,Haas F1 Team,R
+OCO,46.0,0 days 00:01:41.821000,2.0,HARD,25.0,,,False,101.821,Haas F1 Team,R
+OCO,49.0,0 days 00:02:22.847000,3.0,SOFT,2.0,,,False,142.847,Haas F1 Team,R
+OCO,50.0,0 days 00:01:42.089000,3.0,SOFT,3.0,,,False,102.089,Haas F1 Team,R
+OCO,51.0,0 days 00:01:35.859000,3.0,SOFT,4.0,,,False,95.859,Haas F1 Team,R
+OCO,52.0,0 days 00:01:56.629000,3.0,SOFT,5.0,,,False,116.629,Haas F1 Team,R
+LIN,1.0,0 days 00:01:43.006000,1.0,MEDIUM,1.0,,,False,103.006,Racing Bulls,R
+LIN,2.0,0 days 00:01:36.203000,1.0,MEDIUM,2.0,,,False,96.203,Racing Bulls,R
+LIN,3.0,0 days 00:01:35.959000,1.0,MEDIUM,3.0,,,False,95.959,Racing Bulls,R
+LIN,4.0,0 days 00:01:35.642000,1.0,MEDIUM,4.0,,,False,95.642,Racing Bulls,R
+LIN,5.0,0 days 00:01:35.730000,1.0,MEDIUM,5.0,,,False,95.73,Racing Bulls,R
+LIN,6.0,0 days 00:01:35.824000,1.0,MEDIUM,6.0,,,False,95.824,Racing Bulls,R
+LIN,7.0,0 days 00:01:35.972000,1.0,MEDIUM,7.0,,,False,95.972,Racing Bulls,R
+LIN,8.0,0 days 00:01:36.144000,1.0,MEDIUM,8.0,,,False,96.144,Racing Bulls,R
+LIN,9.0,0 days 00:01:36.400000,1.0,MEDIUM,9.0,,,False,96.4,Racing Bulls,R
+LIN,10.0,0 days 00:01:36.249000,1.0,MEDIUM,10.0,,,False,96.249,Racing Bulls,R
+LIN,11.0,0 days 00:01:36.093000,1.0,MEDIUM,11.0,,,False,96.093,Racing Bulls,R
+LIN,12.0,0 days 00:01:35.905000,1.0,MEDIUM,12.0,,,False,95.905,Racing Bulls,R
+LIN,13.0,0 days 00:01:36.167000,1.0,MEDIUM,13.0,,,False,96.167,Racing Bulls,R
+LIN,14.0,0 days 00:01:35.720000,1.0,MEDIUM,14.0,,,False,95.72,Racing Bulls,R
+LIN,15.0,0 days 00:01:35.448000,1.0,MEDIUM,15.0,,,False,95.448,Racing Bulls,R
+LIN,16.0,0 days 00:01:35.990000,1.0,MEDIUM,16.0,,,False,95.99,Racing Bulls,R
+LIN,17.0,0 days 00:01:35.751000,1.0,MEDIUM,17.0,,,False,95.751,Racing Bulls,R
+LIN,18.0,0 days 00:01:35.857000,1.0,MEDIUM,18.0,,,False,95.857,Racing Bulls,R
+LIN,19.0,0 days 00:01:35.923000,1.0,MEDIUM,19.0,,,False,95.923,Racing Bulls,R
+LIN,20.0,0 days 00:01:35.841000,1.0,MEDIUM,20.0,,,False,95.841,Racing Bulls,R
+LIN,21.0,0 days 00:01:35.779000,1.0,MEDIUM,21.0,,,False,95.779,Racing Bulls,R
+LIN,22.0,0 days 00:01:46.791000,1.0,MEDIUM,22.0,,,False,106.791,Racing Bulls,R
+LIN,23.0,0 days 00:01:36.608000,1.0,MEDIUM,23.0,,,False,96.608,Racing Bulls,R
+LIN,24.0,0 days 00:01:35.523000,1.0,MEDIUM,24.0,,,False,95.523,Racing Bulls,R
+LIN,25.0,0 days 00:01:35.820000,1.0,MEDIUM,25.0,,,False,95.82,Racing Bulls,R
+LIN,26.0,0 days 00:01:35.523000,1.0,MEDIUM,26.0,,,False,95.523,Racing Bulls,R
+LIN,29.0,0 days 00:01:33.632000,2.0,HARD,2.0,,,False,93.632,Racing Bulls,R
+LIN,30.0,0 days 00:01:33.928000,2.0,HARD,3.0,,,False,93.928,Racing Bulls,R
+LIN,31.0,0 days 00:01:33.748000,2.0,HARD,4.0,,,False,93.748,Racing Bulls,R
+LIN,32.0,0 days 00:01:33.919000,2.0,HARD,5.0,,,False,93.919,Racing Bulls,R
+LIN,33.0,0 days 00:01:33.853000,2.0,HARD,6.0,,,False,93.853,Racing Bulls,R
+LIN,34.0,0 days 00:01:34.074000,2.0,HARD,7.0,,,False,94.074,Racing Bulls,R
+LIN,35.0,0 days 00:01:34.158000,2.0,HARD,8.0,,,False,94.158,Racing Bulls,R
+LIN,36.0,0 days 00:01:34.380000,2.0,HARD,9.0,,,False,94.38,Racing Bulls,R
+LIN,37.0,0 days 00:01:34.247000,2.0,HARD,10.0,,,False,94.247,Racing Bulls,R
+LIN,38.0,0 days 00:01:53.527000,2.0,HARD,11.0,,,False,113.527,Racing Bulls,R
+LIN,39.0,0 days 00:01:37.215000,2.0,HARD,12.0,,,False,97.215,Racing Bulls,R
+LIN,40.0,0 days 00:01:34.136000,2.0,HARD,13.0,,,False,94.136,Racing Bulls,R
+LIN,41.0,0 days 00:01:34.369000,2.0,HARD,14.0,,,False,94.369,Racing Bulls,R
+LIN,42.0,0 days 00:01:34.110000,2.0,HARD,15.0,,,False,94.11,Racing Bulls,R
+LIN,43.0,0 days 00:01:34.576000,2.0,HARD,16.0,,,False,94.576,Racing Bulls,R
+LIN,44.0,0 days 00:01:34.327000,2.0,HARD,17.0,,,False,94.327,Racing Bulls,R
+LIN,45.0,0 days 00:01:34.039000,2.0,HARD,18.0,,,False,94.039,Racing Bulls,R
+LIN,46.0,0 days 00:01:34.257000,2.0,HARD,19.0,,,False,94.257,Racing Bulls,R
+LIN,49.0,0 days 00:01:46.269000,3.0,SOFT,5.0,,,False,106.269,Racing Bulls,R
+LIN,50.0,0 days 00:02:13.907000,3.0,SOFT,6.0,,,False,133.907,Racing Bulls,R
+LIN,52.0,0 days 00:02:21.471000,3.0,SOFT,8.0,,,False,141.471,Racing Bulls,R
+COL,1.0,0 days 00:01:46.174000,1.0,MEDIUM,1.0,,,False,106.174,Alpine,R
+COL,2.0,0 days 00:01:37.205000,1.0,MEDIUM,2.0,,,False,97.205,Alpine,R
+COL,3.0,0 days 00:01:36.677000,1.0,MEDIUM,3.0,,,False,96.677,Alpine,R
+COL,4.0,0 days 00:01:36.311000,1.0,MEDIUM,4.0,,,False,96.311,Alpine,R
+COL,5.0,0 days 00:01:36.694000,1.0,MEDIUM,5.0,,,False,96.694,Alpine,R
+COL,6.0,0 days 00:01:37.119000,1.0,MEDIUM,6.0,,,False,97.119,Alpine,R
+COL,7.0,0 days 00:01:36.459000,1.0,MEDIUM,7.0,,,False,96.459,Alpine,R
+COL,8.0,0 days 00:01:37.208000,1.0,MEDIUM,8.0,,,False,97.208,Alpine,R
+COL,9.0,0 days 00:01:36.548000,1.0,MEDIUM,9.0,,,False,96.548,Alpine,R
+COL,10.0,0 days 00:01:37.468000,1.0,MEDIUM,10.0,,,False,97.468,Alpine,R
+COL,11.0,0 days 00:01:36.477000,1.0,MEDIUM,11.0,,,False,96.477,Alpine,R
+COL,12.0,0 days 00:01:36.843000,1.0,MEDIUM,12.0,,,False,96.843,Alpine,R
+COL,13.0,0 days 00:01:36.073000,1.0,MEDIUM,13.0,,,False,96.073,Alpine,R
+COL,14.0,0 days 00:01:35.917000,1.0,MEDIUM,14.0,,,False,95.917,Alpine,R
+COL,15.0,0 days 00:01:35.857000,1.0,MEDIUM,15.0,,,False,95.857,Alpine,R
+COL,16.0,0 days 00:01:36.579000,1.0,MEDIUM,16.0,,,False,96.579,Alpine,R
+COL,17.0,0 days 00:01:36.239000,1.0,MEDIUM,17.0,,,False,96.239,Alpine,R
+COL,18.0,0 days 00:01:36.248000,1.0,MEDIUM,18.0,,,False,96.248,Alpine,R
+COL,19.0,0 days 00:01:36.072000,1.0,MEDIUM,19.0,,,False,96.072,Alpine,R
+COL,20.0,0 days 00:01:35.780000,1.0,MEDIUM,20.0,,,False,95.78,Alpine,R
+COL,21.0,0 days 00:01:40.468000,1.0,MEDIUM,21.0,,,False,100.468,Alpine,R
+COL,24.0,0 days 00:01:34.712000,2.0,HARD,2.0,,,False,94.712,Alpine,R
+COL,25.0,0 days 00:01:34.281000,2.0,HARD,3.0,,,False,94.281,Alpine,R
+COL,26.0,0 days 00:01:34.712000,2.0,HARD,4.0,,,False,94.712,Alpine,R
+COL,27.0,0 days 00:01:34.610000,2.0,HARD,5.0,,,False,94.61,Alpine,R
+COL,28.0,0 days 00:01:34.652000,2.0,HARD,6.0,,,False,94.652,Alpine,R
+COL,29.0,0 days 00:01:34.868000,2.0,HARD,7.0,,,False,94.868,Alpine,R
+COL,30.0,0 days 00:01:34.744000,2.0,HARD,8.0,,,False,94.744,Alpine,R
+COL,31.0,0 days 00:01:35.017000,2.0,HARD,9.0,,,False,95.017,Alpine,R
+COL,33.0,0 days 00:01:35.319000,2.0,HARD,11.0,,,False,95.319,Alpine,R
+COL,34.0,0 days 00:01:35.707000,2.0,HARD,12.0,,,False,95.707,Alpine,R
+COL,35.0,0 days 00:01:35.458000,2.0,HARD,13.0,,,False,95.458,Alpine,R
+COL,36.0,0 days 00:01:35.137000,2.0,HARD,14.0,,,False,95.137,Alpine,R
+COL,37.0,0 days 00:01:34.759000,2.0,HARD,15.0,,,False,94.759,Alpine,R
+COL,38.0,0 days 00:01:57.349000,2.0,HARD,16.0,,,False,117.349,Alpine,R
+COL,39.0,0 days 00:01:34.609000,2.0,HARD,17.0,,,False,94.609,Alpine,R
+COL,40.0,0 days 00:01:34.765000,2.0,HARD,18.0,,,False,94.765,Alpine,R
+COL,41.0,0 days 00:01:34.718000,2.0,HARD,19.0,,,False,94.718,Alpine,R
+COL,42.0,0 days 00:01:34.624000,2.0,HARD,20.0,,,False,94.624,Alpine,R
+COL,43.0,0 days 00:01:34.785000,2.0,HARD,21.0,,,False,94.785,Alpine,R
+COL,44.0,0 days 00:01:34.432000,2.0,HARD,22.0,,,False,94.432,Alpine,R
+COL,45.0,0 days 00:01:34.565000,2.0,HARD,23.0,,,False,94.565,Alpine,R
+COL,46.0,0 days 00:01:34.870000,2.0,HARD,24.0,,,False,94.87,Alpine,R
+COL,49.0,0 days 00:01:46.198000,3.0,SOFT,2.0,,,False,106.198,Alpine,R
+COL,50.0,0 days 00:01:49.756000,3.0,SOFT,3.0,,,False,109.756,Alpine,R
+COL,52.0,0 days 00:02:19.959000,3.0,SOFT,5.0,,,False,139.959,Alpine,R
+HAM,1.0,0 days 00:01:36.912000,1.0,MEDIUM,1.0,,,False,96.912,Ferrari,R
+HAM,2.0,0 days 00:01:34.226000,1.0,MEDIUM,2.0,,,False,94.226,Ferrari,R
+HAM,3.0,0 days 00:01:34.050000,1.0,MEDIUM,3.0,,,False,94.05,Ferrari,R
+HAM,4.0,0 days 00:01:33.943000,1.0,MEDIUM,4.0,,,False,93.943,Ferrari,R
+HAM,5.0,0 days 00:01:34.755000,1.0,MEDIUM,5.0,,,False,94.755,Ferrari,R
+HAM,6.0,0 days 00:01:34.672000,1.0,MEDIUM,6.0,,,False,94.672,Ferrari,R
+HAM,7.0,0 days 00:01:34.735000,1.0,MEDIUM,7.0,,,False,94.735,Ferrari,R
+HAM,8.0,0 days 00:01:34.651000,1.0,MEDIUM,8.0,,,False,94.651,Ferrari,R
+HAM,9.0,0 days 00:01:35.009000,1.0,MEDIUM,9.0,,,False,95.009,Ferrari,R
+HAM,10.0,0 days 00:01:34.986000,1.0,MEDIUM,10.0,,,False,94.986,Ferrari,R
+HAM,11.0,0 days 00:01:35.741000,1.0,MEDIUM,11.0,,,False,95.741,Ferrari,R
+HAM,12.0,0 days 00:01:34.641000,1.0,MEDIUM,12.0,,,False,94.641,Ferrari,R
+HAM,13.0,0 days 00:01:34.778000,1.0,MEDIUM,13.0,,,False,94.778,Ferrari,R
+HAM,14.0,0 days 00:01:34.431000,1.0,MEDIUM,14.0,,,False,94.431,Ferrari,R
+HAM,15.0,0 days 00:01:34.761000,1.0,MEDIUM,15.0,,,False,94.761,Ferrari,R
+HAM,16.0,0 days 00:01:35.372000,1.0,MEDIUM,16.0,,,False,95.372,Ferrari,R
+HAM,17.0,0 days 00:01:35.107000,1.0,MEDIUM,17.0,,,False,95.107,Ferrari,R
+HAM,18.0,0 days 00:01:34.887000,1.0,MEDIUM,18.0,,,False,94.887,Ferrari,R
+HAM,19.0,0 days 00:01:34.606000,1.0,MEDIUM,19.0,,,False,94.606,Ferrari,R
+HAM,20.0,0 days 00:01:34.395000,1.0,MEDIUM,20.0,,,False,94.395,Ferrari,R
+HAM,21.0,0 days 00:01:34.801000,1.0,MEDIUM,21.0,,,False,94.801,Ferrari,R
+HAM,22.0,0 days 00:01:44.647000,1.0,MEDIUM,22.0,,,False,104.647,Ferrari,R
+HAM,25.0,0 days 00:01:32.309000,2.0,HARD,2.0,,,False,92.309,Ferrari,R
+HAM,26.0,0 days 00:01:32.667000,2.0,HARD,3.0,,,False,92.667,Ferrari,R
+HAM,27.0,0 days 00:01:32.916000,2.0,HARD,4.0,,,False,92.916,Ferrari,R
+HAM,28.0,0 days 00:01:32.922000,2.0,HARD,5.0,,,False,92.922,Ferrari,R
+HAM,29.0,0 days 00:01:34.747000,2.0,HARD,6.0,,,False,94.747,Ferrari,R
+HAM,30.0,0 days 00:01:33.207000,2.0,HARD,7.0,,,False,93.207,Ferrari,R
+HAM,31.0,0 days 00:01:34.738000,2.0,HARD,8.0,,,False,94.738,Ferrari,R
+HAM,32.0,0 days 00:01:33.746000,2.0,HARD,9.0,,,False,93.746,Ferrari,R
+HAM,33.0,0 days 00:01:33.882000,2.0,HARD,10.0,,,False,93.882,Ferrari,R
+HAM,34.0,0 days 00:01:33.896000,2.0,HARD,11.0,,,False,93.896,Ferrari,R
+HAM,35.0,0 days 00:01:34.034000,2.0,HARD,12.0,,,False,94.034,Ferrari,R
+HAM,36.0,0 days 00:01:33.993000,2.0,HARD,13.0,,,False,93.993,Ferrari,R
+HAM,37.0,0 days 00:01:33.738000,2.0,HARD,14.0,,,False,93.738,Ferrari,R
+HAM,38.0,0 days 00:01:39.294000,2.0,HARD,15.0,,,False,99.294,Ferrari,R
+HAM,39.0,0 days 00:01:51.594000,2.0,HARD,16.0,,,False,111.594,Ferrari,R
+HAM,40.0,0 days 00:01:33.742000,2.0,HARD,17.0,,,False,93.742,Ferrari,R
+HAM,41.0,0 days 00:01:33.421000,2.0,HARD,18.0,,,False,93.421,Ferrari,R
+HAM,42.0,0 days 00:01:33.337000,2.0,HARD,19.0,,,False,93.337,Ferrari,R
+HAM,43.0,0 days 00:01:33.029000,2.0,HARD,20.0,,,False,93.029,Ferrari,R
+HAM,44.0,0 days 00:01:33.042000,2.0,HARD,21.0,,,False,93.042,Ferrari,R
+HAM,45.0,0 days 00:01:32.783000,2.0,HARD,22.0,,,False,92.783,Ferrari,R
+HAM,46.0,0 days 00:01:32.973000,2.0,HARD,23.0,,,False,92.973,Ferrari,R
+HAM,47.0,0 days 00:01:33.060000,2.0,HARD,24.0,,,False,93.06,Ferrari,R
+HAM,52.0,0 days 00:02:23.140000,3.0,SOFT,7.0,,,False,143.14,Ferrari,R
+BOR,1.0,0 days 00:01:45.208000,1.0,MEDIUM,1.0,,,False,105.208,Audi,R
+BOR,2.0,0 days 00:01:36.134000,1.0,MEDIUM,2.0,,,False,96.134,Audi,R
+BOR,3.0,0 days 00:01:36.169000,1.0,MEDIUM,3.0,,,False,96.169,Audi,R
+BOR,4.0,0 days 00:01:36.262000,1.0,MEDIUM,4.0,,,False,96.262,Audi,R
+BOR,5.0,0 days 00:01:36.569000,1.0,MEDIUM,5.0,,,False,96.569,Audi,R
+BOR,6.0,0 days 00:01:36.503000,1.0,MEDIUM,6.0,,,False,96.503,Audi,R
+BOR,7.0,0 days 00:01:35.792000,1.0,MEDIUM,7.0,,,False,95.792,Audi,R
+BOR,8.0,0 days 00:01:35.972000,1.0,MEDIUM,8.0,,,False,95.972,Audi,R
+BOR,9.0,0 days 00:01:36.141000,1.0,MEDIUM,9.0,,,False,96.141,Audi,R
+BOR,10.0,0 days 00:01:36.116000,1.0,MEDIUM,10.0,,,False,96.116,Audi,R
+BOR,11.0,0 days 00:01:35.671000,1.0,MEDIUM,11.0,,,False,95.671,Audi,R
+BOR,12.0,0 days 00:01:35.880000,1.0,MEDIUM,12.0,,,False,95.88,Audi,R
+BOR,13.0,0 days 00:01:36.293000,1.0,MEDIUM,13.0,,,False,96.293,Audi,R
+BOR,14.0,0 days 00:01:35.862000,1.0,MEDIUM,14.0,,,False,95.862,Audi,R
+BOR,15.0,0 days 00:01:35.766000,1.0,MEDIUM,15.0,,,False,95.766,Audi,R
+BOR,16.0,0 days 00:01:36.062000,1.0,MEDIUM,16.0,,,False,96.062,Audi,R
+BOR,17.0,0 days 00:01:35.662000,1.0,MEDIUM,17.0,,,False,95.662,Audi,R
+BOR,18.0,0 days 00:01:35.885000,1.0,MEDIUM,18.0,,,False,95.885,Audi,R
+BOR,19.0,0 days 00:01:35.876000,1.0,MEDIUM,19.0,,,False,95.876,Audi,R
+BOR,20.0,0 days 00:01:36.716000,1.0,MEDIUM,20.0,,,False,96.716,Audi,R
+BOR,21.0,0 days 00:01:36.560000,1.0,MEDIUM,21.0,,,False,96.56,Audi,R
+BOR,22.0,0 days 00:01:44.884000,1.0,MEDIUM,22.0,,,False,104.884,Audi,R
+BOR,23.0,0 days 00:01:35.718000,1.0,MEDIUM,23.0,,,False,95.718,Audi,R
+BOR,24.0,0 days 00:01:35.663000,1.0,MEDIUM,24.0,,,False,95.663,Audi,R
+BOR,25.0,0 days 00:01:35.525000,1.0,MEDIUM,25.0,,,False,95.525,Audi,R
+BOR,28.0,0 days 00:01:34.070000,2.0,HARD,2.0,,,False,94.07,Audi,R
+BOR,29.0,0 days 00:01:33.776000,2.0,HARD,3.0,,,False,93.776,Audi,R
+BOR,30.0,0 days 00:01:33.650000,2.0,HARD,4.0,,,False,93.65,Audi,R
+BOR,31.0,0 days 00:01:34.158000,2.0,HARD,5.0,,,False,94.158,Audi,R
+BOR,32.0,0 days 00:01:34.422000,2.0,HARD,6.0,,,False,94.422,Audi,R
+BOR,33.0,0 days 00:01:34.652000,2.0,HARD,7.0,,,False,94.652,Audi,R
+BOR,34.0,0 days 00:01:34.485000,2.0,HARD,8.0,,,False,94.485,Audi,R
+BOR,35.0,0 days 00:01:34.516000,2.0,HARD,9.0,,,False,94.516,Audi,R
+BOR,36.0,0 days 00:01:34.588000,2.0,HARD,10.0,,,False,94.588,Audi,R
+BOR,37.0,0 days 00:01:34.507000,2.0,HARD,11.0,,,False,94.507,Audi,R
+BOR,38.0,0 days 00:01:54.010000,2.0,HARD,12.0,,,False,114.01,Audi,R
+BOR,39.0,0 days 00:01:37.830000,2.0,HARD,13.0,,,False,97.83,Audi,R
+BOR,40.0,0 days 00:01:34.412000,2.0,HARD,14.0,,,False,94.412,Audi,R
+BOR,41.0,0 days 00:01:34.648000,2.0,HARD,15.0,,,False,94.648,Audi,R
+BOR,42.0,0 days 00:01:34.452000,2.0,HARD,16.0,,,False,94.452,Audi,R
+BOR,43.0,0 days 00:01:34.658000,2.0,HARD,17.0,,,False,94.658,Audi,R
+BOR,44.0,0 days 00:01:34.402000,2.0,HARD,18.0,,,False,94.402,Audi,R
+BOR,45.0,0 days 00:01:34.239000,2.0,HARD,19.0,,,False,94.239,Audi,R
+BOR,46.0,0 days 00:01:34.538000,2.0,HARD,20.0,,,False,94.538,Audi,R
+BOR,49.0,0 days 00:01:43.684000,3.0,SOFT,2.0,,,False,103.684,Audi,R
+BOR,50.0,0 days 00:02:12.538000,3.0,SOFT,3.0,,,False,132.538,Audi,R
+BOR,52.0,0 days 00:02:20.723000,3.0,SOFT,5.0,,,False,140.723,Audi,R
+SAI,1.0,0 days 00:01:43.989000,1.0,MEDIUM,1.0,,,False,103.989,Williams,R
+SAI,2.0,0 days 00:01:36.527000,1.0,MEDIUM,2.0,,,False,96.527,Williams,R
+SAI,3.0,0 days 00:01:36.470000,1.0,MEDIUM,3.0,,,False,96.47,Williams,R
+SAI,4.0,0 days 00:01:36.292000,1.0,MEDIUM,4.0,,,False,96.292,Williams,R
+SAI,5.0,0 days 00:01:38.075000,1.0,MEDIUM,5.0,,,False,98.075,Williams,R
+SAI,6.0,0 days 00:01:37.424000,1.0,MEDIUM,6.0,,,False,97.424,Williams,R
+SAI,7.0,0 days 00:01:37.155000,1.0,MEDIUM,7.0,,,False,97.155,Williams,R
+SAI,9.0,0 days 00:01:37.749000,1.0,MEDIUM,9.0,,,False,97.749,Williams,R
+SAI,10.0,0 days 00:01:37.881000,1.0,MEDIUM,10.0,,,False,97.881,Williams,R
+SAI,11.0,0 days 00:01:36.954000,1.0,MEDIUM,11.0,,,False,96.954,Williams,R
+SAI,12.0,0 days 00:01:36.976000,1.0,MEDIUM,12.0,,,False,96.976,Williams,R
+SAI,13.0,0 days 00:01:36.635000,1.0,MEDIUM,13.0,,,False,96.635,Williams,R
+SAI,14.0,0 days 00:01:36.051000,1.0,MEDIUM,14.0,,,False,96.051,Williams,R
+SAI,15.0,0 days 00:01:36.383000,1.0,MEDIUM,15.0,,,False,96.383,Williams,R
+SAI,16.0,0 days 00:01:36.554000,1.0,MEDIUM,16.0,,,False,96.554,Williams,R
+SAI,18.0,0 days 00:01:36.657000,1.0,MEDIUM,18.0,,,False,96.657,Williams,R
+SAI,19.0,0 days 00:01:36.288000,1.0,MEDIUM,19.0,,,False,96.288,Williams,R
+SAI,22.0,0 days 00:01:35.449000,2.0,HARD,2.0,,,False,95.449,Williams,R
+SAI,23.0,0 days 00:01:34.923000,2.0,HARD,3.0,,,False,94.923,Williams,R
+SAI,25.0,0 days 00:01:36.742000,2.0,HARD,5.0,,,False,96.742,Williams,R
+SAI,26.0,0 days 00:01:35.549000,2.0,HARD,6.0,,,False,95.549,Williams,R
+SAI,27.0,0 days 00:01:35.707000,2.0,HARD,7.0,,,False,95.707,Williams,R
+SAI,28.0,0 days 00:01:35.769000,2.0,HARD,8.0,,,False,95.769,Williams,R
+SAI,29.0,0 days 00:01:35.453000,2.0,HARD,9.0,,,False,95.453,Williams,R
+SAI,30.0,0 days 00:01:35.522000,2.0,HARD,10.0,,,False,95.522,Williams,R
+SAI,31.0,0 days 00:01:35.620000,2.0,HARD,11.0,,,False,95.62,Williams,R
+SAI,32.0,0 days 00:01:37.184000,2.0,HARD,12.0,,,False,97.184,Williams,R
+SAI,33.0,0 days 00:01:36.566000,2.0,HARD,13.0,,,False,96.566,Williams,R
+SAI,34.0,0 days 00:01:37.358000,2.0,HARD,14.0,,,False,97.358,Williams,R
+SAI,35.0,0 days 00:01:35.775000,2.0,HARD,15.0,,,False,95.775,Williams,R
+SAI,36.0,0 days 00:01:36.697000,2.0,HARD,16.0,,,False,96.697,Williams,R
+SAI,37.0,0 days 00:01:36.901000,2.0,HARD,17.0,,,False,96.901,Williams,R
+SAI,38.0,0 days 00:01:59.393000,2.0,HARD,18.0,,,False,119.393,Williams,R
+SAI,39.0,0 days 00:01:35.260000,2.0,HARD,19.0,,,False,95.26,Williams,R
+SAI,40.0,0 days 00:01:35.542000,2.0,HARD,20.0,,,False,95.542,Williams,R
+SAI,41.0,0 days 00:01:35.553000,2.0,HARD,21.0,,,False,95.553,Williams,R
+SAI,42.0,0 days 00:01:35.085000,2.0,HARD,22.0,,,False,95.085,Williams,R
+SAI,43.0,0 days 00:01:35.666000,2.0,HARD,23.0,,,False,95.666,Williams,R
+SAI,44.0,0 days 00:01:36.988000,2.0,HARD,24.0,,,False,96.988,Williams,R
+SAI,45.0,0 days 00:01:35.600000,2.0,HARD,25.0,,,False,95.6,Williams,R
+SAI,46.0,0 days 00:01:36.704000,2.0,HARD,26.0,,,False,96.704,Williams,R
+SAI,47.0,0 days 00:02:08.204000,2.0,HARD,27.0,,,False,128.204,Williams,R
+SAI,50.0,0 days 00:01:38.352000,3.0,SOFT,2.0,,,False,98.352,Williams,R
+SAI,51.0,0 days 00:01:32.734000,3.0,SOFT,3.0,,,False,92.734,Williams,R
+SAI,52.0,0 days 00:02:05.438000,3.0,SOFT,4.0,,,False,125.438,Williams,R
+HAD,1.0,0 days 00:01:38.756000,1.0,MEDIUM,1.0,,,False,98.756,Red Bull Racing,R
+HAD,2.0,0 days 00:01:34.945000,1.0,MEDIUM,2.0,,,False,94.945,Red Bull Racing,R
+HAD,3.0,0 days 00:01:36.372000,1.0,MEDIUM,3.0,,,False,96.372,Red Bull Racing,R
+HAD,4.0,0 days 00:01:34.846000,1.0,MEDIUM,4.0,,,False,94.846,Red Bull Racing,R
+HAD,5.0,0 days 00:01:35.002000,1.0,MEDIUM,5.0,,,False,95.002,Red Bull Racing,R
+HAD,6.0,0 days 00:01:34.531000,1.0,MEDIUM,6.0,,,False,94.531,Red Bull Racing,R
+HAD,7.0,0 days 00:01:34.882000,1.0,MEDIUM,7.0,,,False,94.882,Red Bull Racing,R
+HAD,8.0,0 days 00:01:35.170000,1.0,MEDIUM,8.0,,,False,95.17,Red Bull Racing,R
+HAD,9.0,0 days 00:01:35.340000,1.0,MEDIUM,9.0,,,False,95.34,Red Bull Racing,R
+HAD,10.0,0 days 00:01:35.537000,1.0,MEDIUM,10.0,,,False,95.537,Red Bull Racing,R
+HAD,11.0,0 days 00:01:35.653000,1.0,MEDIUM,11.0,,,False,95.653,Red Bull Racing,R
+HAD,12.0,0 days 00:01:35.565000,1.0,MEDIUM,12.0,,,False,95.565,Red Bull Racing,R
+HAD,13.0,0 days 00:01:35.336000,1.0,MEDIUM,13.0,,,False,95.336,Red Bull Racing,R
+HAD,14.0,0 days 00:01:35.029000,1.0,MEDIUM,14.0,,,False,95.029,Red Bull Racing,R
+HAD,15.0,0 days 00:01:35.305000,1.0,MEDIUM,15.0,,,False,95.305,Red Bull Racing,R
+HAD,16.0,0 days 00:01:35.184000,1.0,MEDIUM,16.0,,,False,95.184,Red Bull Racing,R
+HAD,17.0,0 days 00:01:35.382000,1.0,MEDIUM,17.0,,,False,95.382,Red Bull Racing,R
+HAD,18.0,0 days 00:01:35.024000,1.0,MEDIUM,18.0,,,False,95.024,Red Bull Racing,R
+HAD,21.0,0 days 00:01:34.043000,2.0,HARD,2.0,,,False,94.043,Red Bull Racing,R
+HAD,22.0,0 days 00:01:45.667000,2.0,HARD,3.0,,,False,105.667,Red Bull Racing,R
+HAD,23.0,0 days 00:01:34.730000,2.0,HARD,4.0,,,False,94.73,Red Bull Racing,R
+HAD,24.0,0 days 00:01:34.502000,2.0,HARD,5.0,,,False,94.502,Red Bull Racing,R
+HAD,25.0,0 days 00:01:34.330000,2.0,HARD,6.0,,,False,94.33,Red Bull Racing,R
+HAD,26.0,0 days 00:01:34.704000,2.0,HARD,7.0,,,False,94.704,Red Bull Racing,R
+HAD,27.0,0 days 00:01:34.636000,2.0,HARD,8.0,,,False,94.636,Red Bull Racing,R
+HAD,28.0,0 days 00:01:34.243000,2.0,HARD,9.0,,,False,94.243,Red Bull Racing,R
+HAD,29.0,0 days 00:01:33.941000,2.0,HARD,10.0,,,False,93.941,Red Bull Racing,R
+HAD,30.0,0 days 00:01:34.877000,2.0,HARD,11.0,,,False,94.877,Red Bull Racing,R
+HAD,31.0,0 days 00:01:34.725000,2.0,HARD,12.0,,,False,94.725,Red Bull Racing,R
+HAD,32.0,0 days 00:01:34.843000,2.0,HARD,13.0,,,False,94.843,Red Bull Racing,R
+HAD,33.0,0 days 00:01:34.760000,2.0,HARD,14.0,,,False,94.76,Red Bull Racing,R
+HAD,34.0,0 days 00:01:34.324000,2.0,HARD,15.0,,,False,94.324,Red Bull Racing,R
+HAD,35.0,0 days 00:01:34.260000,2.0,HARD,16.0,,,False,94.26,Red Bull Racing,R
+HAD,36.0,0 days 00:01:34.961000,2.0,HARD,17.0,,,False,94.961,Red Bull Racing,R
+HAD,37.0,0 days 00:01:34.324000,2.0,HARD,18.0,,,False,94.324,Red Bull Racing,R
+HAD,40.0,0 days 00:01:32.268000,3.0,MEDIUM,2.0,,,False,92.268,Red Bull Racing,R
+HAD,41.0,0 days 00:01:32.697000,3.0,MEDIUM,3.0,,,False,92.697,Red Bull Racing,R
+HAD,42.0,0 days 00:01:32.919000,3.0,MEDIUM,4.0,,,False,92.919,Red Bull Racing,R
+HAD,43.0,0 days 00:01:32.895000,3.0,MEDIUM,5.0,,,False,92.895,Red Bull Racing,R
+HAD,44.0,0 days 00:01:32.693000,3.0,MEDIUM,6.0,,,False,92.693,Red Bull Racing,R
+HAD,45.0,0 days 00:01:32.481000,3.0,MEDIUM,7.0,,,False,92.481,Red Bull Racing,R
+HAD,46.0,0 days 00:01:33.072000,3.0,MEDIUM,8.0,,,False,93.072,Red Bull Racing,R
+HAD,49.0,0 days 00:02:04.842000,4.0,SOFT,5.0,,,False,124.842,Red Bull Racing,R
+HAD,50.0,0 days 00:02:16.488000,4.0,SOFT,6.0,,,False,136.488,Red Bull Racing,R
+HAD,52.0,0 days 00:02:22.241000,4.0,SOFT,8.0,,,False,142.241,Red Bull Racing,R
+RUS,1.0,0 days 00:01:38.171000,1.0,MEDIUM,1.0,,,False,98.171,Mercedes,R
+RUS,2.0,0 days 00:01:34.809000,1.0,MEDIUM,2.0,,,False,94.809,Mercedes,R
+RUS,3.0,0 days 00:01:34.725000,1.0,MEDIUM,3.0,,,False,94.725,Mercedes,R
+RUS,4.0,0 days 00:01:34.598000,1.0,MEDIUM,4.0,,,False,94.598,Mercedes,R
+RUS,5.0,0 days 00:01:34.769000,1.0,MEDIUM,5.0,,,False,94.769,Mercedes,R
+RUS,6.0,0 days 00:01:34.872000,1.0,MEDIUM,6.0,,,False,94.872,Mercedes,R
+RUS,7.0,0 days 00:01:34.469000,1.0,MEDIUM,7.0,,,False,94.469,Mercedes,R
+RUS,8.0,0 days 00:01:34.797000,1.0,MEDIUM,8.0,,,False,94.797,Mercedes,R
+RUS,9.0,0 days 00:01:35.043000,1.0,MEDIUM,9.0,,,False,95.043,Mercedes,R
+RUS,10.0,0 days 00:01:35.047000,1.0,MEDIUM,10.0,,,False,95.047,Mercedes,R
+RUS,11.0,0 days 00:01:35.107000,1.0,MEDIUM,11.0,,,False,95.107,Mercedes,R
+RUS,12.0,0 days 00:01:34.961000,1.0,MEDIUM,12.0,,,False,94.961,Mercedes,R
+RUS,13.0,0 days 00:01:35.077000,1.0,MEDIUM,13.0,,,False,95.077,Mercedes,R
+RUS,14.0,0 days 00:01:34.708000,1.0,MEDIUM,14.0,,,False,94.708,Mercedes,R
+RUS,15.0,0 days 00:01:34.564000,1.0,MEDIUM,15.0,,,False,94.564,Mercedes,R
+RUS,16.0,0 days 00:01:34.867000,1.0,MEDIUM,16.0,,,False,94.867,Mercedes,R
+RUS,17.0,0 days 00:01:35.783000,1.0,MEDIUM,17.0,,,False,95.783,Mercedes,R
+RUS,18.0,0 days 00:01:35.196000,1.0,MEDIUM,18.0,,,False,95.196,Mercedes,R
+RUS,19.0,0 days 00:01:34.581000,1.0,MEDIUM,19.0,,,False,94.581,Mercedes,R
+RUS,20.0,0 days 00:01:34.553000,1.0,MEDIUM,20.0,,,False,94.553,Mercedes,R
+RUS,21.0,0 days 00:01:34.405000,1.0,MEDIUM,21.0,,,False,94.405,Mercedes,R
+RUS,22.0,0 days 00:01:45.934000,1.0,MEDIUM,22.0,,,False,105.934,Mercedes,R
+RUS,25.0,0 days 00:01:32.758000,2.0,HARD,2.0,,,False,92.758,Mercedes,R
+RUS,26.0,0 days 00:01:32.807000,2.0,HARD,3.0,,,False,92.807,Mercedes,R
+RUS,27.0,0 days 00:01:32.953000,2.0,HARD,4.0,,,False,92.953,Mercedes,R
+RUS,28.0,0 days 00:01:33.108000,2.0,HARD,5.0,,,False,93.108,Mercedes,R
+RUS,29.0,0 days 00:01:34.497000,2.0,HARD,6.0,,,False,94.497,Mercedes,R
+RUS,30.0,0 days 00:01:33.734000,2.0,HARD,7.0,,,False,93.734,Mercedes,R
+RUS,31.0,0 days 00:01:33.895000,2.0,HARD,8.0,,,False,93.895,Mercedes,R
+RUS,32.0,0 days 00:01:34.015000,2.0,HARD,9.0,,,False,94.015,Mercedes,R
+RUS,33.0,0 days 00:01:34.180000,2.0,HARD,10.0,,,False,94.18,Mercedes,R
+RUS,36.0,0 days 00:01:32.489000,3.0,MEDIUM,8.0,,,False,92.489,Mercedes,R
+RUS,37.0,0 days 00:01:32.498000,3.0,MEDIUM,9.0,,,False,92.498,Mercedes,R
+RUS,38.0,0 days 00:01:44.164000,3.0,MEDIUM,10.0,,,False,104.164,Mercedes,R
+RUS,39.0,0 days 00:01:45.496000,3.0,MEDIUM,11.0,,,False,105.496,Mercedes,R
+RUS,40.0,0 days 00:01:32.583000,3.0,MEDIUM,12.0,,,False,92.583,Mercedes,R
+RUS,41.0,0 days 00:01:32.732000,3.0,MEDIUM,13.0,,,False,92.732,Mercedes,R
+RUS,42.0,0 days 00:01:32.686000,3.0,MEDIUM,14.0,,,False,92.686,Mercedes,R
+RUS,43.0,0 days 00:01:32.755000,3.0,MEDIUM,15.0,,,False,92.755,Mercedes,R
+RUS,44.0,0 days 00:01:32.491000,3.0,MEDIUM,16.0,,,False,92.491,Mercedes,R
+RUS,45.0,0 days 00:01:33.142000,3.0,MEDIUM,17.0,,,False,93.142,Mercedes,R
+RUS,46.0,0 days 00:01:32.986000,3.0,MEDIUM,18.0,,,False,92.986,Mercedes,R
+RUS,47.0,0 days 00:01:33.258000,3.0,MEDIUM,19.0,,,False,93.258,Mercedes,R
+RUS,48.0,0 days 00:02:06.839000,3.0,MEDIUM,20.0,,,False,126.839,Mercedes,R
+RUS,49.0,0 days 00:02:10.986000,3.0,MEDIUM,21.0,,,False,130.986,Mercedes,R
+RUS,52.0,0 days 00:02:23.285000,3.0,MEDIUM,24.0,,,False,143.285,Mercedes,R
+BOT,1.0,0 days 00:01:47.296000,1.0,MEDIUM,1.0,,,False,107.296,Cadillac,R
+BOT,2.0,0 days 00:01:38.708000,1.0,MEDIUM,2.0,,,False,98.708,Cadillac,R
+BOT,3.0,0 days 00:01:37.527000,1.0,MEDIUM,3.0,,,False,97.527,Cadillac,R
+BOT,4.0,0 days 00:01:37.283000,1.0,MEDIUM,4.0,,,False,97.283,Cadillac,R
+BOT,5.0,0 days 00:01:37.157000,1.0,MEDIUM,5.0,,,False,97.157,Cadillac,R
+BOT,6.0,0 days 00:01:38.028000,1.0,MEDIUM,6.0,,,False,98.028,Cadillac,R
+BOT,7.0,0 days 00:01:38.414000,1.0,MEDIUM,7.0,,,False,98.414,Cadillac,R
+BOT,8.0,0 days 00:01:37.759000,1.0,MEDIUM,8.0,,,False,97.759,Cadillac,R
+BOT,9.0,0 days 00:01:38.164000,1.0,MEDIUM,9.0,,,False,98.164,Cadillac,R
+BOT,10.0,0 days 00:01:38.044000,1.0,MEDIUM,10.0,,,False,98.044,Cadillac,R
+BOT,11.0,0 days 00:01:38.082000,1.0,MEDIUM,11.0,,,False,98.082,Cadillac,R
+BOT,12.0,0 days 00:01:37.854000,1.0,MEDIUM,12.0,,,False,97.854,Cadillac,R
+BOT,13.0,0 days 00:01:37.644000,1.0,MEDIUM,13.0,,,False,97.644,Cadillac,R
+BOT,14.0,0 days 00:01:37.700000,1.0,MEDIUM,14.0,,,False,97.7,Cadillac,R
+BOT,15.0,0 days 00:01:37.577000,1.0,MEDIUM,15.0,,,False,97.577,Cadillac,R
+BOT,16.0,0 days 00:01:37.667000,1.0,MEDIUM,16.0,,,False,97.667,Cadillac,R
+BOT,17.0,0 days 00:01:37.675000,1.0,MEDIUM,17.0,,,False,97.675,Cadillac,R
+BOT,18.0,0 days 00:01:38.067000,1.0,MEDIUM,18.0,,,False,98.067,Cadillac,R
+BOT,19.0,0 days 00:01:37.829000,1.0,MEDIUM,19.0,,,False,97.829,Cadillac,R
+BOT,20.0,0 days 00:01:38.788000,1.0,MEDIUM,20.0,,,False,98.788,Cadillac,R
+BOT,21.0,0 days 00:01:47.040000,1.0,MEDIUM,21.0,,,False,107.04,Cadillac,R
+BOT,22.0,0 days 00:01:39.272000,1.0,MEDIUM,22.0,,,False,99.272,Cadillac,R
+BOT,23.0,0 days 00:01:37.992000,1.0,MEDIUM,23.0,,,False,97.992,Cadillac,R
+BOT,24.0,0 days 00:01:39.176000,1.0,MEDIUM,24.0,,,False,99.176,Cadillac,R
+BOT,25.0,0 days 00:01:40.201000,1.0,MEDIUM,25.0,,,False,100.201,Cadillac,R
+BOT,26.0,0 days 00:01:37.500000,1.0,MEDIUM,26.0,,,False,97.5,Cadillac,R
+BOT,27.0,0 days 00:01:37.926000,1.0,MEDIUM,27.0,,,False,97.926,Cadillac,R
+BOT,28.0,0 days 00:01:38.598000,1.0,MEDIUM,28.0,,,False,98.598,Cadillac,R
+BOT,31.0,0 days 00:01:35.893000,2.0,HARD,2.0,,,False,95.893,Cadillac,R
+BOT,32.0,0 days 00:01:36.192000,2.0,HARD,3.0,,,False,96.192,Cadillac,R
+BOT,33.0,0 days 00:01:36.204000,2.0,HARD,4.0,,,False,96.204,Cadillac,R
+BOT,34.0,0 days 00:01:36.540000,2.0,HARD,5.0,,,False,96.54,Cadillac,R
+BOT,35.0,0 days 00:01:36.131000,2.0,HARD,6.0,,,False,96.131,Cadillac,R
+BOT,36.0,0 days 00:01:36.181000,2.0,HARD,7.0,,,False,96.181,Cadillac,R
+BOT,37.0,0 days 00:01:51.519000,2.0,HARD,8.0,,,False,111.519,Cadillac,R
+BOT,38.0,0 days 00:01:46.271000,2.0,HARD,9.0,,,False,106.271,Cadillac,R
+BOT,39.0,0 days 00:01:37.651000,2.0,HARD,10.0,,,False,97.651,Cadillac,R
+BOT,40.0,0 days 00:01:38.450000,2.0,HARD,11.0,,,False,98.45,Cadillac,R
+BOT,41.0,0 days 00:01:36.141000,2.0,HARD,12.0,,,False,96.141,Cadillac,R
+BOT,42.0,0 days 00:01:36.287000,2.0,HARD,13.0,,,False,96.287,Cadillac,R
+BOT,43.0,0 days 00:01:36.161000,2.0,HARD,14.0,,,False,96.161,Cadillac,R
+BOT,44.0,0 days 00:01:37.012000,2.0,HARD,15.0,,,False,97.012,Cadillac,R
+BOT,45.0,0 days 00:01:36.561000,2.0,HARD,16.0,,,False,96.561,Cadillac,R
+BOT,48.0,0 days 00:01:41.889000,3.0,SOFT,2.0,,,False,101.889,Cadillac,R
+BOT,49.0,0 days 00:01:53.938000,3.0,SOFT,3.0,,,False,113.938,Cadillac,R
+BOT,50.0,0 days 00:01:46.482000,3.0,SOFT,4.0,,,False,106.482,Cadillac,R
+BOT,51.0,0 days 00:01:38.626000,3.0,SOFT,5.0,,,False,98.626,Cadillac,R
+BOT,52.0,0 days 00:01:45.132000,3.0,SOFT,6.0,,,False,105.132,Cadillac,R
+PIA,1.0,0 days 00:01:45.476000,1.0,MEDIUM,1.0,,,False,105.476,McLaren,R
+PIA,4.0,0 days 00:01:34.363000,2.0,HARD,2.0,,,False,94.363,McLaren,R
+PIA,5.0,0 days 00:01:34.721000,2.0,HARD,3.0,,,False,94.721,McLaren,R
+PIA,6.0,0 days 00:01:34.631000,2.0,HARD,4.0,,,False,94.631,McLaren,R
+PIA,7.0,0 days 00:01:34.878000,2.0,HARD,5.0,,,False,94.878,McLaren,R
+PIA,8.0,0 days 00:01:34.798000,2.0,HARD,6.0,,,False,94.798,McLaren,R
+PIA,9.0,0 days 00:01:35.396000,2.0,HARD,7.0,,,False,95.396,McLaren,R
+PIA,10.0,0 days 00:01:35.224000,2.0,HARD,8.0,,,False,95.224,McLaren,R
+PIA,11.0,0 days 00:01:35.302000,2.0,HARD,9.0,,,False,95.302,McLaren,R
+PIA,12.0,0 days 00:01:35.640000,2.0,HARD,10.0,,,False,95.64,McLaren,R
+PIA,13.0,0 days 00:01:35.182000,2.0,HARD,11.0,,,False,95.182,McLaren,R
+PIA,14.0,0 days 00:01:35.317000,2.0,HARD,12.0,,,False,95.317,McLaren,R
+PIA,15.0,0 days 00:01:36.324000,2.0,HARD,13.0,,,False,96.324,McLaren,R
+PIA,16.0,0 days 00:01:35.157000,2.0,HARD,14.0,,,False,95.157,McLaren,R
+PIA,17.0,0 days 00:01:35.241000,2.0,HARD,15.0,,,False,95.241,McLaren,R
+PIA,18.0,0 days 00:01:34.928000,2.0,HARD,16.0,,,False,94.928,McLaren,R
+PIA,19.0,0 days 00:01:34.863000,2.0,HARD,17.0,,,False,94.863,McLaren,R
+PIA,20.0,0 days 00:01:34.996000,2.0,HARD,18.0,,,False,94.996,McLaren,R
+PIA,21.0,0 days 00:01:45.378000,2.0,HARD,19.0,,,False,105.378,McLaren,R
+PIA,22.0,0 days 00:01:35.295000,2.0,HARD,20.0,,,False,95.295,McLaren,R
+PIA,23.0,0 days 00:01:34.964000,2.0,HARD,21.0,,,False,94.964,McLaren,R
+PIA,24.0,0 days 00:01:34.763000,2.0,HARD,22.0,,,False,94.763,McLaren,R
+PIA,25.0,0 days 00:01:34.685000,2.0,HARD,23.0,,,False,94.685,McLaren,R
+PIA,26.0,0 days 00:01:34.616000,2.0,HARD,24.0,,,False,94.616,McLaren,R
+PIA,27.0,0 days 00:01:34.990000,2.0,HARD,25.0,,,False,94.99,McLaren,R
+PIA,29.0,0 days 00:01:35.402000,2.0,HARD,27.0,,,False,95.402,McLaren,R
+PIA,30.0,0 days 00:01:35.285000,2.0,HARD,28.0,,,False,95.285,McLaren,R
+PIA,31.0,0 days 00:01:36.685000,2.0,HARD,29.0,,,False,96.685,McLaren,R
+PIA,32.0,0 days 00:01:35.710000,2.0,HARD,30.0,,,False,95.71,McLaren,R
+PIA,33.0,0 days 00:01:35.303000,2.0,HARD,31.0,,,False,95.303,McLaren,R
+PIA,34.0,0 days 00:01:36.816000,2.0,HARD,32.0,,,False,96.816,McLaren,R
+PIA,35.0,0 days 00:01:35.929000,2.0,HARD,33.0,,,False,95.929,McLaren,R
+PIA,38.0,0 days 00:01:51.162000,3.0,MEDIUM,5.0,,,False,111.162,McLaren,R
+PIA,39.0,0 days 00:01:33.169000,3.0,MEDIUM,6.0,,,False,93.169,McLaren,R
+PIA,40.0,0 days 00:01:33.535000,3.0,MEDIUM,7.0,,,False,93.535,McLaren,R
+PIA,41.0,0 days 00:01:33.145000,3.0,MEDIUM,8.0,,,False,93.145,McLaren,R
+PIA,42.0,0 days 00:01:32.917000,3.0,MEDIUM,9.0,,,False,92.917,McLaren,R
+PIA,43.0,0 days 00:01:33.069000,3.0,MEDIUM,10.0,,,False,93.069,McLaren,R
+PIA,44.0,0 days 00:01:34.287000,3.0,MEDIUM,11.0,,,False,94.287,McLaren,R
+PIA,45.0,0 days 00:01:33.405000,3.0,MEDIUM,12.0,,,False,93.405,McLaren,R
+PIA,46.0,0 days 00:01:33.032000,3.0,MEDIUM,13.0,,,False,93.032,McLaren,R
+PIA,50.0,0 days 00:01:34.706000,4.0,SOFT,6.0,,,False,94.706,McLaren,R
+PIA,51.0,0 days 00:01:33.586000,4.0,SOFT,7.0,,,False,93.586,McLaren,R
+PIA,52.0,0 days 00:02:08.578000,4.0,SOFT,8.0,,,False,128.578,McLaren,R
+BEA,1.0,0 days 00:01:49.557000,1.0,MEDIUM,1.0,,,False,109.557,Haas F1 Team,R
+BEA,2.0,0 days 00:01:37.833000,1.0,MEDIUM,2.0,,,False,97.833,Haas F1 Team,R
+BEA,3.0,0 days 00:01:37.373000,1.0,MEDIUM,3.0,,,False,97.373,Haas F1 Team,R
+BEA,4.0,0 days 00:01:37.130000,1.0,MEDIUM,4.0,,,False,97.13,Haas F1 Team,R
+BEA,5.0,0 days 00:01:36.867000,1.0,MEDIUM,5.0,,,False,96.867,Haas F1 Team,R
+BEA,6.0,0 days 00:01:36.479000,1.0,MEDIUM,6.0,,,False,96.479,Haas F1 Team,R
+BEA,7.0,0 days 00:01:37.331000,1.0,MEDIUM,7.0,,,False,97.331,Haas F1 Team,R
+BEA,8.0,0 days 00:01:37.205000,1.0,MEDIUM,8.0,,,False,97.205,Haas F1 Team,R
+BEA,9.0,0 days 00:01:37.289000,1.0,MEDIUM,9.0,,,False,97.289,Haas F1 Team,R
+BEA,10.0,0 days 00:01:38.369000,1.0,MEDIUM,10.0,,,False,98.369,Haas F1 Team,R
+BEA,11.0,0 days 00:01:37.041000,1.0,MEDIUM,11.0,,,False,97.041,Haas F1 Team,R
+BEA,12.0,0 days 00:01:37.180000,1.0,MEDIUM,12.0,,,False,97.18,Haas F1 Team,R
+BEA,13.0,0 days 00:01:37.119000,1.0,MEDIUM,13.0,,,False,97.119,Haas F1 Team,R
+BEA,14.0,0 days 00:01:36.894000,1.0,MEDIUM,14.0,,,False,96.894,Haas F1 Team,R
+BEA,15.0,0 days 00:01:37.135000,1.0,MEDIUM,15.0,,,False,97.135,Haas F1 Team,R
+BEA,16.0,0 days 00:01:36.996000,1.0,MEDIUM,16.0,,,False,96.996,Haas F1 Team,R
+BEA,17.0,0 days 00:01:37.008000,1.0,MEDIUM,17.0,,,False,97.008,Haas F1 Team,R
+BEA,18.0,0 days 00:01:37.453000,1.0,MEDIUM,18.0,,,False,97.453,Haas F1 Team,R
+BEA,19.0,0 days 00:01:37.157000,1.0,MEDIUM,19.0,,,False,97.157,Haas F1 Team,R
+BEA,20.0,0 days 00:01:36.729000,1.0,MEDIUM,20.0,,,False,96.729,Haas F1 Team,R
+BEA,21.0,0 days 00:01:46.856000,1.0,MEDIUM,21.0,,,False,106.856,Haas F1 Team,R
+BEA,22.0,0 days 00:01:36.419000,1.0,MEDIUM,22.0,,,False,96.419,Haas F1 Team,R
+BEA,23.0,0 days 00:01:36.657000,1.0,MEDIUM,23.0,,,False,96.657,Haas F1 Team,R
+BEA,24.0,0 days 00:01:36.956000,1.0,MEDIUM,24.0,,,False,96.956,Haas F1 Team,R
+BEA,25.0,0 days 00:01:36.495000,1.0,MEDIUM,25.0,,,False,96.495,Haas F1 Team,R
+BEA,26.0,0 days 00:01:36.617000,1.0,MEDIUM,26.0,,,False,96.617,Haas F1 Team,R
+BEA,27.0,0 days 00:01:37.320000,1.0,MEDIUM,27.0,,,False,97.32,Haas F1 Team,R
+BEA,28.0,0 days 00:01:37.185000,1.0,MEDIUM,28.0,,,False,97.185,Haas F1 Team,R
+BEA,31.0,0 days 00:01:34.455000,2.0,HARD,2.0,,,False,94.455,Haas F1 Team,R
+BEA,32.0,0 days 00:01:34.854000,2.0,HARD,3.0,,,False,94.854,Haas F1 Team,R
+BEA,33.0,0 days 00:01:35.006000,2.0,HARD,4.0,,,False,95.006,Haas F1 Team,R
+BEA,34.0,0 days 00:01:34.565000,2.0,HARD,5.0,,,False,94.565,Haas F1 Team,R
+BEA,35.0,0 days 00:01:35.352000,2.0,HARD,6.0,,,False,95.352,Haas F1 Team,R
+BEA,36.0,0 days 00:01:35.004000,2.0,HARD,7.0,,,False,95.004,Haas F1 Team,R
+BEA,37.0,0 days 00:01:39.886000,2.0,HARD,8.0,,,False,99.886,Haas F1 Team,R
+BEA,38.0,0 days 00:01:53.009000,2.0,HARD,9.0,,,False,113.009,Haas F1 Team,R
+BEA,39.0,0 days 00:01:36.431000,2.0,HARD,10.0,,,False,96.431,Haas F1 Team,R
+BEA,40.0,0 days 00:01:35.464000,2.0,HARD,11.0,,,False,95.464,Haas F1 Team,R
+BEA,41.0,0 days 00:01:35.163000,2.0,HARD,12.0,,,False,95.163,Haas F1 Team,R
+BEA,42.0,0 days 00:01:34.989000,2.0,HARD,13.0,,,False,94.989,Haas F1 Team,R
+BEA,43.0,0 days 00:01:35.876000,2.0,HARD,14.0,,,False,95.876,Haas F1 Team,R
+BEA,44.0,0 days 00:01:35.994000,2.0,HARD,15.0,,,False,95.994,Haas F1 Team,R
+BEA,45.0,0 days 00:01:34.916000,2.0,HARD,16.0,,,False,94.916,Haas F1 Team,R
+BEA,46.0,0 days 00:01:40.750000,2.0,HARD,17.0,,,False,100.75,Haas F1 Team,R
+BEA,49.0,0 days 00:02:29.732000,3.0,SOFT,5.0,,,False,149.732,Haas F1 Team,R
+BEA,50.0,0 days 00:01:42.712000,3.0,SOFT,6.0,,,False,102.712,Haas F1 Team,R
+BEA,51.0,0 days 00:01:36.174000,3.0,SOFT,7.0,,,False,96.174,Haas F1 Team,R
+BEA,52.0,0 days 00:01:56.945000,3.0,SOFT,8.0,,,False,116.945,Haas F1 Team,R

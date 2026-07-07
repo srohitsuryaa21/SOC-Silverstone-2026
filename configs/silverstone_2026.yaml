@@ -1,0 +1,40 @@
+year: 2026
+event: British Grand Prix
+cache_dir: cache/fastf1
+processed_dir: data/processed
+figure_dir: outputs/figures
+report_dir: outputs/reports
+
+sessions:
+  - SQ
+  - S
+  - Q
+  - R
+
+telemetry:
+  throttle_wot_threshold: 98.0
+  min_points_per_straight: 8
+  derating_accel_threshold_kmh_s: 0.15
+  derating_speed_drop_kmh: 0.5
+  rolling_window_samples: 5
+  reference_before_end_m: 100.0
+
+tyres:
+  min_laps_per_stint: 4
+  exclude_pit_in_out: true
+
+# Approximate Silverstone distance ranges in metres.
+# Refine these after inspecting generated speed-distance plots.
+straights:
+  - name: National Pit Straight
+    start_m: 0
+    end_m: 680
+  - name: Copse to Maggotts Run
+    start_m: 760
+    end_m: 1220
+  - name: Wellington Straight
+    start_m: 1780
+    end_m: 2520
+  - name: Hangar Straight
+    start_m: 3820
+    end_m: 4680

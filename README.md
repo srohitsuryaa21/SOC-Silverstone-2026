@@ -1,104 +1,51 @@
-# SOC-Silverstone
+# Silverstone 2026
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastF1](https://img.shields.io/badge/Data-FastF1-E10600?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Analysis%20Complete-2E8B57?style=for-the-badge)
+Did drivers who carried more speed down the straights also lose pace faster as their tyres aged?
 
-Battery deployment and tyre degradation analysis for the **2026 British Grand Prix at Silverstone**, using FastF1 public telemetry.
+Across **90 stints** at the British Grand Prix, the correlation was close to zero. Split the weekend into sessions and the picture changes. The sprint and the race even point in opposite directions.
 
-> Important: F1 does not publish raw ERS state-of-charge or battery deployment channels. This project uses an **inferred deployment proxy** from speed, throttle, and distance behavior on straights.
+[Interactive analysis](https://rohitsuryaa.com/work/silverstone-telemetry/) · [Stint data](data/processed/deployment_tyre_merged.csv) · [Driver comparisons](outputs/reports/summary.md)
 
-## Headline Result
+![Pearson correlation between reference speed and lap time slope. Sprint qualifying −0.36, sprint −0.55, race +0.21, all sessions −0.04.](docs/sessions.svg)
 
-Inferred deployment efficiency and tyre degradation were effectively independent across the weekend (`r = -0.04`). The strongest teammate advantages on the deployment proxy came from **Antonelli**, **Norris**, **Gasly**, and **Leclerc**.
+A positive value means that higher reference speeds tended to go with lap times rising faster as the tyres aged. The pooled figure also includes one qualifying stint. One observation can’t give a separate qualifying correlation.
 
-![Deployment proxy vs tyre degradation](outputs/figures/deployment_vs_tyre_degradation.png)
+## What I could measure
 
-## Quick Links
+FastF1’s public channels don’t include battery state of charge. I used speed near the end of four sections of the circuit as a rough indicator of deployment. A tow, a different setup or a better corner exit could also explain a speed advantage.
 
-- [Project Plan](SOC-Silverstone_project_plan.md)
-- [Analysis Script](scripts/run_analysis.py)
-- [Configuration](configs/silverstone_2026.yaml)
-- [Full Generated Summary](outputs/reports/summary.md)
-- [Key Graph](outputs/figures/deployment_vs_tyre_degradation.png)
+- **Speed.** [The telemetry code](src/soc_silverstone/deployment.py) interpolates speed 100 metres before the end of each configured section. It also flags times when throttle is at least 98% and speed levels off or falls.
+- **Pace.** [The stint calculation](src/soc_silverstone/tyres.py) fits lap time against tyre age after excluding pit entry, pit exit and deleted laps. A stint needs at least four usable laps and two distinct tyre ages.
+- **Comparison.** Each stint gets a lap time slope and the driver’s average reference speed for that session. Drivers with several stints contribute several points with the same speed estimate.
 
-## Key Findings
+The [scatter plot](outputs/figures/deployment_vs_tyre_degradation.png) shows several extreme slopes. Traffic and race interruptions can move lap times sharply. I’d separate those laps before drawing a conclusion about battery use or tyre wear.
 
-| Question | Short Answer |
-|---|---|
-| Did harder inferred deployment increase tyre degradation? | No clear relationship. Correlation was almost zero (`r = -0.04`). |
-| Who had the strongest teammate deployment edge? | Antonelli over Russell (`+7.89 km/h`), Norris over Piastri (`+5.35 km/h`), Gasly over Colapinto (`+3.63 km/h`), Leclerc over Hamilton (`+2.78 km/h`). |
-| Top overall deployment proxy averages | Antonelli (`250.93 km/h`), Norris (`250.32 km/h`), Bortoleto (`249.10 km/h`), Hulkenberg (`248.56 km/h`). |
-| Main caveat | Deployment is inferred from public telemetry, not measured battery state. |
+## Check the result without downloading telemetry
 
-## Final Conclusion
+Run this from the repository root with pandas installed. The final row includes all four sessions.
 
-Silverstone 2026 showed deployment behavior as more of a straight-line execution and setup differentiator than a direct tyre-degradation driver. The clearest teammate wins on the inferred deployment proxy were Antonelli, Norris, Gasly, and Leclerc, while tyre degradation stayed mostly independent.
+```python
+import pandas as pd
 
-<details>
-<summary><strong>Methodology</strong></summary>
+stints = pd.read_csv("data/processed/deployment_tyre_merged.csv")
+speed = "deployment_reference_speed_kmh"
+slope = "deg_slope_s_per_lap"
 
-1. Load Sprint Qualifying, Sprint, Qualifying, and Race data with FastF1.
-2. Identify key Silverstone straights from configurable distance windows.
-3. Detect inferred derating where throttle is near 100% but speed plateaus or drops.
-4. Measure deployment proxy as speed at a fixed reference point before braking.
-5. Fit tyre degradation as lap-time slope versus tyre life per stint.
-6. Compare teammate pairs and correlate deployment proxy with tyre degradation.
-
-</details>
-
-<details>
-<summary><strong>Generated Outputs</strong></summary>
-
-| Output | Location |
-|---|---|
-| Processed deployment metrics | `data/processed/deployment_lap_straight_metrics.csv` |
-| Deployment summary | `data/processed/deployment_summary.csv` |
-| Tyre degradation slopes | `data/processed/tyre_degradation_slopes.csv` |
-| Deployment vs tyre degradation graph | `outputs/figures/deployment_vs_tyre_degradation.png` |
-| Full Markdown summary | `outputs/reports/summary.md` |
-
-</details>
-
-## Run Locally
-
-```powershell
-cd D:\SOC-Silverstone-2026
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python scripts\run_analysis.py --config configs\silverstone_2026.yaml
+for code, group in stints.groupby("Session"):
+    if len(group) > 1:
+        print(code, len(group), round(group[speed].corr(group[slope]), 2))
+print("All", len(stints), round(stints[speed].corr(stints[slope]), 2))
 ```
 
-Run only one session:
+## Rebuild the weekend
 
-```powershell
-python scripts\run_analysis.py --config configs\silverstone_2026.yaml --sessions R
+Use Python 3.11+ in a virtual environment. The first run needs network access for FastF1.
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/run_analysis.py --config configs/silverstone_2026.yaml --strict
 ```
 
-## Project Layout
+The [configuration](configs/silverstone_2026.yaml) defines the four distance windows, thresholds, cache and output paths. The [runner](scripts/run_analysis.py) rebuilds the CSVs, figures and report. To study just the race, add `--sessions R`. A partial run writes to the same output paths, so use a separate config if you want to keep both runs.
 
-```text
-SOC-Silverstone-2026/
-+-- configs/
-|   +-- silverstone_2026.yaml
-+-- scripts/
-|   +-- run_analysis.py
-+-- src/
-|   +-- soc_silverstone/
-+-- outputs/
-|   +-- figures/
-|   +-- reports/
-+-- data/
-|   +-- processed/
-+-- SOC-Silverstone_project_plan.md
-+-- requirements.txt
-+-- README.md
-```
-
-## Notes
-
-- The exact FastF1 event name is `British Grand Prix`, not `Great Britain`.
-- Sprint sessions are included because FastF1 provided `SQ` and `S` for this event.
-- Silverstone straight ranges are configurable in `configs/silverstone_2026.yaml`.
-- Generated cache files stay local under `cache/` and are not intended for GitHub.
+[Project plan](SOC-Silverstone_project_plan.md) · [Straight-by-straight measurements](data/processed/deployment_lap_straight_metrics.csv) · [Individual laps](data/processed/stint_laps.csv)

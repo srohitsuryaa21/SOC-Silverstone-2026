@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOC Silverstone · Live demo</title>
+<meta name="description" content="Compare straight line speed and tyre wear for every stint of the 2026 British Grand Prix weekend.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23ff5a36'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="kit.css">
+<style>:root{--accent:#ff5a36}</style>
+</head>
+<body>
+<header class="top"><i></i><b>SOC Silverstone</b><span>Live demo · FastF1 data, British Grand Prix 2026</span>
+<nav><a href="https://github.com/srohitsuryaa21/SOC-Silverstone-2026">Code</a><a href="https://rohitsuryaa.com/work/silverstone-telemetry/">Case study</a><a href="https://rohitsuryaa.com/">Rohit Suryaa</a></nav></header>
+<main>
+<aside>
+<h1>Did speed on the straights cost tyres?</h1>
+<p>Each dot is one stint. Further right means faster on the straights. Higher means lap times got worse as the tyres aged.</p>
+<div id="ses"></div>
+<label class="f">Driver<select id="drv"></select></label>
+<label class="f" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="calm" style="width:auto"> Leave out stints changing by more than 1 second a lap</label>
+<div class="card" style="padding:12px 14px"><span class="dim">Correlation</span><br><strong id="r" style="font:400 46px/1.1 Instrument,serif;color:var(--accent)"></strong><br><small id="rsay"></small></div>
+<p class="note">Speed near the end of four straights stands in for battery use, because public data has no battery readings. A tow or a better corner exit can look the same.</p>
+</aside>
+<section class="stage">
+<div class="card fill" style="flex:1.25"><div class="head"><h2>All stints</h2><small>click a dot to see its laps · <button class="tblbtn" data-table="#dots">Show table</button></small></div><div id="dots"></div><div class="key" id="key" style="margin-top:8px"></div></div>
+<div class="card fill"><div class="head"><h2 id="st"></h2><small id="sts"></small></div><div id="laps"></div></div>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

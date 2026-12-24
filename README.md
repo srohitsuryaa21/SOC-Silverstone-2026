@@ -1,3 +1,5 @@
+<img src="demo/logo.svg" width="76" height="76" alt="">
+
 # Silverstone 2026
 
 **[Try the live demo](https://srohitsuryaa21.github.io/SOC-Silverstone-2026/)**
